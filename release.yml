@@ -6,6 +6,7 @@
 
 extends:  jotunn
 assembly: ValheimArmory
+author_name: MidnightMods
 
 # Copy the build into this machine's mod manager profiles after every
 # build. Destinations live in /mnt/c/Users/carls/Documents/projects/Valheim_Stuff/mod-tools/.config/config.yml,
@@ -20,13 +21,8 @@ publish:
     enabled: true
   discord:
     enabled: true
-
   thunderstore:
     enabled: true
-    author_name: MidnightMods          # the Thunderstore TEAM, not your username
-    communities: [valheim]
-    categories: []                    # optional
-    has_nsfw_content: false           # optional, default false
 
   hexium:
     enabled: false
