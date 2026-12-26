@@ -16,7 +16,8 @@ deploy:
 publish:
   github:
     enabled: true
-
+  strata-arcnxs:
+    enabled: true
   discord:
     enabled: true
 
