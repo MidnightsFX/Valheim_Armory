@@ -40,68 +40,69 @@ The ingredients shown are the default recipes; a server can change them in the c
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
   | Antler Bow | Workbench | Post-Meadows | 15 Finewood, 20 Resin, 3 Hard Antler, 1 Eikthyr Trophy | `VAAntler_Bow` | ![Antler Bow Icon](https://i.imgur.com/YYavFT6.png) |
-  | Antler Dagger | Workbench | Post-Meadows | 3 Finewood, 16 Resin, 3 Hard Antler, 1 Eikthyr Trophy | `VAAntler_dagger` | ![Antler Dagger Icon](https://i.imgur.com/TImtKNo.png) |
+  | Antler Knife | Workbench | Post-Meadows | 3 Finewood, 16 Resin, 3 Hard Antler, 1 Eikthyr Trophy | `VAAntler_dagger` | ![Antler Dagger Icon](https://i.imgur.com/TImtKNo.png) |
   | Antler Sword | Workbench | Post-Meadows | 3 Finewood, 16 Resin, 3 Hard Antler, 1 Eikthyr Trophy | `VAAntler_Sword` | ![Antler Sword Icon](https://i.imgur.com/uw1ZNgz.png) |
+  | Antler Greatsword | Workbench | Post-Meadows | 15 Finewood, 30 Resin, 3 Hard Antler, 1 Eikthyr Trophy | `VAAntler_greatsword` | ![Antler Greatsword Icon](https://github.com/MidnightsFX/Valheim_Armory/blob/master/ValheimArmoryArt/icons/antler_greatsword.png?raw=true) |
   | Antler Atgeir | Workbench | Post-Meadows | 15 Finewood, 30 Resin, 3 Hard Antler, 1 Eikthyr Trophy | `VAatgeir_antler` | ![Antler Atgier Icon](https://i.imgur.com/URdXvZc.png) |
-  | Antler Greataxe | Workbench | Post-Meadows | 15 Finewood, 30 Resin, 3 Hard Antler, 1 Eikthyr Trophy | `VAAntler_greataxe` | ![Antler Greataxe Icon](https://i.imgur.com/jIAHbCD.png) |
+  | Antler Battleaxe | Workbench | Post-Meadows | 15 Finewood, 30 Resin, 3 Hard Antler, 1 Eikthyr Trophy | `VAAntler_greataxe` | ![Antler Greataxe Icon](https://i.imgur.com/jIAHbCD.png) |
 
   ## Elder
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-  | Vine hammer | Forge | Post-Blackforest | 4 Bronze, 30 Stone, 1 Swamp Key, 1 The Elder Trophy | `VAElderHammer` | ![Elder Sledgehammer icon](https://i.imgur.com/IvJzuX3.png) |
-  | Vine shield | Forge | Post-Blackforest | 16 Wood, 8 Bronze, 1 Swamp Key, 1 The Elder Trophy | `VAElderRoundShield` | ![Elders roundshield icon](https://i.imgur.com/2eNj45X.png) |
-  | Vine crossbow | Forge | Post-Blackforest | 4 Bronze, 20 Corewood, 1 Swamp Key, 1 The Elder Trophy | `VACrossbowElder` | ![Elders crossbow Icon](https://i.imgur.com/fDaATMs.png) |
-  | Vine sword | Forge | Post-Blackforest | 2 Bronze, 16 Stone, 1 Swamp Key, 1 The Elder Trophy | `VAVine_Sword` | ![Elders Sword Icon](https://i.imgur.com/621VD59.png) |
-  | Vine mace | Forge | Post-Blackforest | 2 Bronze, 16 Stone, 1 Swamp Key, 1 The Elder Trophy | `VAElder_mace` | ![Elders Mace Icon](https://i.imgur.com/SfYdLP7.png) |
+  | Vine Sledge | Forge | Post-Blackforest | 4 Bronze, 30 Stone, 1 Swamp Key, 1 The Elder Trophy | `VAElderHammer` | ![Elder Sledgehammer icon](https://i.imgur.com/IvJzuX3.png) |
+  | Vine Shield | Forge | Post-Blackforest | 16 Wood, 8 Bronze, 1 Swamp Key, 1 The Elder Trophy | `VAElderRoundShield` | ![Elders roundshield icon](https://i.imgur.com/2eNj45X.png) |
+  | Vine Crossbow | Forge | Post-Blackforest | 4 Bronze, 20 Corewood, 1 Swamp Key, 1 The Elder Trophy | `VACrossbowElder` | ![Elders crossbow Icon](https://i.imgur.com/fDaATMs.png) |
+  | Vine Sword | Forge | Post-Blackforest | 2 Bronze, 16 Stone, 1 Swamp Key, 1 The Elder Trophy | `VAVine_Sword` | ![Elders Sword Icon](https://i.imgur.com/621VD59.png) |
+  | Vine Mace | Forge | Post-Blackforest | 2 Bronze, 16 Stone, 1 Swamp Key, 1 The Elder Trophy | `VAElder_mace` | ![Elders Mace Icon](https://i.imgur.com/SfYdLP7.png) |
 
   ## Bonemass
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-  | Bonerot Sledge | Forge | Post-Swamp | 10 Withered Bone, 30 Iron, 1 Wishbone, 1 Bonemass Trophy | `VABonemassWarhammer` | ![Bonemass Warhammer icon](https://i.postimg.cc/LXhpnFY0/bonemass-warhammer.png) |
+  | Skull Sledge | Forge | Post-Swamp | 10 Withered Bone, 30 Iron, 1 Wishbone, 1 Bonemass Trophy | `VABonemassWarhammer` | ![Bonemass Warhammer icon](https://i.postimg.cc/LXhpnFY0/bonemass-warhammer.png) |
   | Bonerot Greatsword | Forge | Post-Swamp | 15 Withered Bone, 30 Iron, 1 Wishbone, 1 Bonemass Trophy | `VABonemassGreatsword` | ![bonemass greatsword icon](https://i.postimg.cc/0Q3qSX75/bonemass-greatsword.png) |
   | Bonerot Sword | Forge | Post-Swamp | 10 Withered Bone, 22 Iron, 1 Wishbone, 1 Bonemass Trophy | `VABonemassSword` | ![bonemass sword icon](https://i.postimg.cc/TYnpRnX5/bonemass-sword.png) |
   | Bonerot Knife | Forge | Post-Swamp | 2 Withered Bone, 12 Iron, 1 Wishbone, 1 Bonemass Trophy | `VABonemassDagger` | ![Bonemasses dagger icon](https://i.postimg.cc/qq3HxcGs/bonemass-dagger.png) |
   | Bonerot Axe | Forge | Post-Swamp | 6 Withered Bone, 20 Iron, 1 Wishbone, 1 Bonemass Trophy | `VABone_axe` | ![Bonemasses axe](https://i.postimg.cc/Wzr98FpZ/bonemass-axe.png) |
-  | Bonerot Dualaxes | Forge | Post-Swamp | 12 Withered Bone, 40 Iron, 1 Wishbone, 1 Bonemass Trophy | `VABone_dualaxes` | ![Bonemasses dualaxe](https://i.postimg.cc/P5d6b5g8/bonerot-dualaxes.png) |
+  | Bonerot dualaxes | Forge | Post-Swamp | 12 Withered Bone, 40 Iron, 1 Wishbone, 1 Bonemass Trophy | `VABone_dualaxes` | ![Bonemasses dualaxe](https://i.postimg.cc/P5d6b5g8/bonerot-dualaxes.png) |
 
   ## Moder
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-  | Dragonfrost sword | Forge | Post-Mountain | 4 Ancient Bark, 30 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VASwordModer` | ![Ice sword Icon](https://i.postimg.cc/hPTmNHFS/moder-sword.png) |
-  | Dragonfrost spear | Forge | Post-Mountain | 15 Ancient Bark, 8 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VASpearModer` | ![Ice Spear Icon](https://i.postimg.cc/t7QXhSDk/moder-spear.png) |
-  | Dragonfrost crossbow | Forge | Post-Mountain | 10 Ancient Bark, 20 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VACrossbowModerNew` | ![Dragonfrost crossbow icon](https://i.postimg.cc/cJycSr3x/moder-crossbow-new.png) |
-  | Dragonfrost crossbow (legacy) | Forge | Post-Mountain | 10 Ancient Bark, 20 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VACrossbowModer` | ![Mechanical Crossbow Icon](https://i.imgur.com/KMNzFgZ.png) |
+  | Dragonfrost Sword | Forge | Post-Mountain | 4 Ancient Bark, 30 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VASwordModer` | ![Ice sword Icon](https://i.postimg.cc/hPTmNHFS/moder-sword.png) |
+  | Dragonfrost Spear | Forge | Post-Mountain | 15 Ancient Bark, 8 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VASpearModer` | ![Ice Spear Icon](https://i.postimg.cc/t7QXhSDk/moder-spear.png) |
+  | Dragonfrost Crossbow | Forge | Post-Mountain | 10 Ancient Bark, 20 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VACrossbowModerNew` | ![Dragonfrost crossbow icon](https://i.postimg.cc/cJycSr3x/moder-crossbow-new.png) |
+  | Dragonfrost Crossbow (Legacy) | Forge | Post-Mountain | 10 Ancient Bark, 20 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VACrossbowModer` | ![Mechanical Crossbow Icon](https://i.imgur.com/KMNzFgZ.png) |
   | Dragonfrost shield | Forge | Post-Mountain | 24 Finewood, 16 Silver, 10 Dragon Tear, 1 Moder Trophy | `VAModer_shield` | ![Moder shield](https://i.postimg.cc/C1q7K5BQ/modershiled-v2.png) |
-  | Dragonfrost buckler | Forge | Post-Mountain | 24 Finewood, 16 Silver, 10 Dragon Tear, 1 Moder Trophy | `VAModer_RoundShield` | ![Moder roundshield](https://i.imgur.com/kDHDtJT.png) |
-  | Dragonfrost knife | Forge | Post-Mountain | 4 Ancient Bark, 15 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VAdagger_moder` | ![Moder Knife](https://i.postimg.cc/FHbKx4ML/moder-dagger.png) |
-  | Dragonfrost dual knives | Forge | Post-Mountain | 10 Dragon Tear, 1 Moder Trophy, 15 Silver, 6 Ancient Bark | `VAdagger_moder_2h` | ![Dual Ice Knives](https://i.postimg.cc/t4zx4WCw/moder-dagger-2h.png) |
-  | Dragonfrost greatsword | Forge | Post-Mountain | 25 Crystal, 15 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VAModer_greatsword` | ![Moder greatsword](https://i.postimg.cc/c4nCrYTT/moder-greatsword.png) |
+  | Dragonfrost Shield | Forge | Post-Mountain | 24 Finewood, 16 Silver, 10 Dragon Tear, 1 Moder Trophy | `VAModer_RoundShield` | ![Moder roundshield](https://i.imgur.com/kDHDtJT.png) |
+  | Dragonfrost Knife | Forge | Post-Mountain | 4 Ancient Bark, 15 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VAdagger_moder` | ![Moder Knife](https://i.postimg.cc/FHbKx4ML/moder-dagger.png) |
+  | Dragonfrost knives | Forge | Post-Mountain | 10 Dragon Tear, 1 Moder Trophy, 15 Silver, 6 Ancient Bark | `VAdagger_moder_2h` | ![Dual Ice Knives](https://i.postimg.cc/t4zx4WCw/moder-dagger-2h.png) |
+  | Dragonfrost Greatsword | Forge | Post-Mountain | 25 Crystal, 15 Obsidian, 10 Dragon Tear, 1 Moder Trophy | `VAModer_greatsword` | ![Moder greatsword](https://i.postimg.cc/c4nCrYTT/moder-greatsword.png) |
   | Dragonfrost Axe | Forge | Post-Mountain | 10 Dragon Tear, 1 Moder Trophy, 15 Silver, 8 Finewood | `VAModer_Axe` | ![Moder Knife](https://i.postimg.cc/qvjBRLDq/moder-axe-1h.png) |
-  | Dragonfrost Dual axes | Forge | Post-Mountain | 10 Dragon Tear, 1 Moder Trophy, 30 Silver, 16 Finewood | `VAModer_dualaxes` | ![Moder Knife](https://i.postimg.cc/FH9sNqZw/moder-dualaxes.png) |
+  | Dragonfrost Dualaxes | Forge | Post-Mountain | 10 Dragon Tear, 1 Moder Trophy, 30 Silver, 16 Finewood | `VAModer_dualaxes` | ![Moder Knife](https://i.postimg.cc/FH9sNqZw/moder-dualaxes.png) |
 
   *Note the legacy Dragonfrost crossbow is uncraftable by default, existing ones keep working*
 
   ## Yagluth
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-  | Goblin king atgeir | Forge | Post-Plains | 10 Black Metal, 4 Iron, 2 Torn Spirit, 1 Yagluth Trophy | `VAYagluthAtgeir` | ![darkmetal atgeir](https://i.imgur.com/LXLNlF0.png) |
-  | Goblin king greatsword | Forge | Post-Plains | 10 Black Metal, 4 Iron, 2 Torn Spirit, 1 Yagluth Trophy | `VAYagluth_greatsword` | ![darkmetal greatsword](https://i.imgur.com/diyEKHx.png) |
-  | Goblin king knuckles | Forge | Post-Plains | 4 Black Metal, 6 Iron, 2 Torn Spirit, 1 Yagluth Trophy | `VAFist_Yagluth` | ![darkmetal knuckles](https://i.imgur.com/yGTlNh1.png) |
+  | Goblin King Atgeir | Forge | Post-Plains | 10 Black Metal, 4 Iron, 2 Torn Spirit, 1 Yagluth Trophy | `VAYagluthAtgeir` | ![darkmetal atgeir](https://i.imgur.com/LXLNlF0.png) |
+  | Goblin King Greatsword | Forge | Post-Plains | 10 Black Metal, 4 Iron, 2 Torn Spirit, 1 Yagluth Trophy | `VAYagluth_greatsword` | ![darkmetal greatsword](https://i.imgur.com/diyEKHx.png) |
+  | Goblin Kings Knuckles | Forge | Post-Plains | 4 Black Metal, 6 Iron, 2 Torn Spirit, 1 Yagluth Trophy | `VAFist_Yagluth` | ![darkmetal knuckles](https://i.imgur.com/yGTlNh1.png) |
 
   ## Queen
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-  | Carapace sword | Blackforge | Post-Mistlands | 3 Yggdrasil Wood, 10 Refined Eitr, 3 Blue Jute, 1 The Queen Trophy | `VASwordQueen` | ![carapace sword](https://i.imgur.com/hXZKfvN.png) |
-  | Carapace dagger | Blackforge | Post-Mistlands | 2 Yggdrasil Wood, 10 Refined Eitr, 2 Blue Jute, 1 The Queen Trophy | `VAdagger_queen` | ![carapace dagger](https://i.imgur.com/zbJagxI.png) |
-  | Pincer greatsword | Blackforge | Post-Mistlands | 10 Yggdrasil Wood, 20 Refined Eitr, 4 Blue Jute, 1 The Queen Trophy | `VAQueen_greatsword` | ![pincer greatsword](https://i.imgur.com/cR358cp.png) |
-  | Pincer greatbow | Blackforge | Post-Mistlands | 10 Yggdrasil Wood, 20 Refined Eitr, 4 Blue Jute, 1 The Queen Trophy | `VAQueen_bow` | ![pincer greatbow](https://i.imgur.com/CUFQTOp.png) |
+  | Carapace Sword | Blackforge | Post-Mistlands | 3 Yggdrasil Wood, 10 Refined Eitr, 3 Blue Jute, 1 The Queen Trophy | `VASwordQueen` | ![carapace sword](https://i.imgur.com/hXZKfvN.png) |
+  | Carapace Knife | Blackforge | Post-Mistlands | 2 Yggdrasil Wood, 10 Refined Eitr, 2 Blue Jute, 1 The Queen Trophy | `VAdagger_queen` | ![carapace dagger](https://i.imgur.com/zbJagxI.png) |
+  | Pincer Greatsword | Blackforge | Post-Mistlands | 10 Yggdrasil Wood, 20 Refined Eitr, 4 Blue Jute, 1 The Queen Trophy | `VAQueen_greatsword` | ![pincer greatsword](https://i.imgur.com/cR358cp.png) |
+  | Pincer Greatbow | Blackforge | Post-Mistlands | 10 Yggdrasil Wood, 20 Refined Eitr, 4 Blue Jute, 1 The Queen Trophy | `VAQueen_bow` | ![pincer greatbow](https://i.imgur.com/CUFQTOp.png) |
 
   ## Fader
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-  | Dreadfire sword | Blackforge | Post-Ashlands | 30 Flametal, 30 Charred Bone, 1 Fader Trophy, 1 Fader Relic | `VASwordFader` | ![fader sword](https://i.postimg.cc/NFwjfrtZ/fader-sword.png) |
-  | Dreadfire greatsword | Blackforge | Post-Ashlands | 40 Flametal, 20 Charred Bone, 1 Fader Trophy, 1 Fader Relic | `VAGreatswordFader` | ![fader greatsword](https://i.postimg.cc/G2DpCxWk/fader-greatsword.png) |
-  | Dreadfire spear | Blackforge | Post-Ashlands | 24 Flametal, 10 Ashwood, 1 Fader Trophy, 1 Fader Relic | `VASpearFader` | ![pincer greatsword](https://i.postimg.cc/QNpMYSkD/fader-spear.png) |
+  | Dreadfire Sword | Blackforge | Post-Ashlands | 30 Flametal, 30 Charred Bone, 1 Fader Trophy, 1 Fader Relic | `VASwordFader` | ![fader sword](https://i.postimg.cc/NFwjfrtZ/fader-sword.png) |
+  | Dreadfire Greatsword | Blackforge | Post-Ashlands | 40 Flametal, 20 Charred Bone, 1 Fader Trophy, 1 Fader Relic | `VAGreatswordFader` | ![fader greatsword](https://i.postimg.cc/G2DpCxWk/fader-greatsword.png) |
+  | Dreadfire Spear | Blackforge | Post-Ashlands | 24 Flametal, 10 Ashwood, 1 Fader Trophy, 1 Fader Relic | `VASpearFader` | ![pincer greatsword](https://i.postimg.cc/QNpMYSkD/fader-spear.png) |
 
 </details>
 
@@ -128,8 +129,8 @@ The ingredients shown are the default recipes; a server can change them in the c
   | Bronze Bolt | Forge | Blackforest | 8 Wood, 1 Bronze, 2 Feathers (makes 20) | `VAbolt_bronze` | ![bronze bolt](https://i.imgur.com/cUJTlB3.png) |
   | Fire Bolt | Workbench | Blackforest | 8 Wood, 8 Resin, 2 Feathers (makes 20) | `VAFireBolt` | ![fire bolt](https://i.imgur.com/iZ5fOrF.png) |
   | Poison Bolt | Forge | Swamp | 8 Wood, 1 Iron, 2 Feathers, 1 Ooze (makes 20) | `VAbolt_poison` | ![iron poison bolt](https://i.imgur.com/mVLDfm8.png) |
-  | Surtling Bolt | Forge | Swamp | 8 Wood, 1 Iron, 2 Feathers, 1 Surtling Core (makes 20) | `VASurtlingBolt` | ![blackmetal surtling bolt](https://i.imgur.com/iZ5fOrF.png) |
-  | Frost Bolt | Forge | Mountain | 8 Wood, 1 Silver, 2 Feathers, 1 Freeze Gland (makes 20) | `VAbolt_frost` | ![Silver Frost bolt](https://i.imgur.com/0FGHrBB.png) |
+  | Surtling Fire Bolt | Forge | Swamp | 8 Wood, 1 Iron, 2 Feathers, 1 Surtling Core (makes 20) | `VASurtlingBolt` | ![blackmetal surtling bolt](https://i.imgur.com/iZ5fOrF.png) |
+  | Silver Frost Bolt | Forge | Mountain | 8 Wood, 1 Silver, 2 Feathers, 1 Freeze Gland (makes 20) | `VAbolt_frost` | ![Silver Frost bolt](https://i.imgur.com/0FGHrBB.png) |
   | Obsidian Bolt | Workbench | Mountain | 8 Wood, 4 Obsidian, 2 Feathers (makes 20) | `VAObsidianBolt` | ![obsidian bolt](https://i.imgur.com/luqYGzO.png) |
   | Needle Bolt | Workbench | Plains | 8 Needle, 2 Feathers (makes 20) | `VABoltNeedle` | ![needle bolt](https://i.postimg.cc/t4VwknJ4/needle-bolt.png) |
 
@@ -183,7 +184,7 @@ The ingredients shown are the default recipes; a server can change them in the c
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
   | Flint Axe | Workbench | Meadows | 4 Wood, 6 Flint | `VAFlint_Axe` | ![flint axe](https://i.postimg.cc/65XzwQ5Y/flint-axe.png) |
   | Silver Axe | Forge | Mountain | 15 Ancient Bark, 20 Silver, 8 Crystal | `VAcrystal_axe` | ![crystal axe icon](https://i.postimg.cc/KjVkkWNf/silver-axe-1h-icon.png) |
-  | Jotuns Bane (half) | Blackforge | Mistlands | 10 Refined Eitr, 15 Iron, 5 Yggdrasil Wood, 3 Bilebag | `VAJotunn_single_axe` | ![jotun half blade](https://i.postimg.cc/63xxYX7M/jotunn-halfblade.png) |
+  | Jotun Bane | Blackforge | Mistlands | 10 Refined Eitr, 15 Iron, 5 Yggdrasil Wood, 3 Bilebag | `VAJotunn_single_axe` | ![jotun half blade](https://i.postimg.cc/63xxYX7M/jotunn-halfblade.png) |
   | Flametal Axe | Blackforge | Ashlands | 12 Flametal, 4 Asksvin Hide, 10 Charred Bone | `VAFlametal_Axe` | ![flametal axe](https://i.postimg.cc/6Q9CMc8Z/flametal-Axe-Base.png) |
   | Flametal Blood Axe | Blackforge | Ashlands | 12 Flametal, 1 Bloodstone, 10 Charred Bone, 1 Flametal Axe | `VAFlametal_Axe_Blood` | ![flametal blood axe](https://i.postimg.cc/sXg9gmyz/flametal_axe_1h_blood.png) |
   | Flametal Lightning Axe | Blackforge | Ashlands | 12 Flametal, 1 Iolite, 10 Charred Bone, 1 Flametal Axe | `VAFlametal_Axe_Lightning` | ![flametal lightning axe](https://i.postimg.cc/QMbJDP2S/flametal_axe_1h_lightning.png) |
@@ -193,12 +194,12 @@ The ingredients shown are the default recipes; a server can change them in the c
 
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-  | Flint Dualaxes | Workbench | Meadows | 10 Wood, 12 Flint | `VAFlint_dualaxes` | ![flint dualaxes icon](https://i.postimg.cc/d0Ljnkng/flint-dualaxes.png) |
-  | Bronze Dualaxes | Forge | Blackforest | 8 Wood, 16 Bronze, 4 Leather Scraps | `VABronze_dualaxes` | ![bronze dualaxes icon](https://i.postimg.cc/dtNPdYGw/bronze-dualaxes.png) |
-  | Iron Dualaxes | Forge | Swamp | 8 Ancient Bark, 40 Iron, 4 Leather Scraps | `VAIron_dualaxes` | ![iron dualaxes icon](https://i.postimg.cc/TP4JqtCy/iron-dualaxes.png) |
+  | Flint Doubleaxes | Workbench | Meadows | 10 Wood, 12 Flint | `VAFlint_dualaxes` | ![flint dualaxes icon](https://i.postimg.cc/d0Ljnkng/flint-dualaxes.png) |
+  | Bronze Doubleaxes | Forge | Blackforest | 8 Wood, 16 Bronze, 4 Leather Scraps | `VABronze_dualaxes` | ![bronze dualaxes icon](https://i.postimg.cc/dtNPdYGw/bronze-dualaxes.png) |
+  | Iron Doubleaxes | Forge | Swamp | 8 Ancient Bark, 40 Iron, 4 Leather Scraps | `VAIron_dualaxes` | ![iron dualaxes icon](https://i.postimg.cc/TP4JqtCy/iron-dualaxes.png) |
   | Crystal Dualaxes | Forge | Mountain | 30 Ancient Bark, 50 Silver, 16 Crystal | `VACrystal_dualaxes` | ![crystal dualaxes icon](https://i.postimg.cc/MGQvNtzf/crystal-dualaxes.png) |
   | Blackmetal Dualaxes | Forge | Plains | 50 Black Metal, 14 Finewood, 8 Linen Thread | `VABlackmetal_dualaxes` | ![blackmetal dualaxes icon](https://i.postimg.cc/509WLNK9/blackmetal-dualaxes.png) |
-  | Jotun Dualaxes | Blackforge | Mistlands | 35 Refined Eitr, 25 Iron, 14 Yggdrasil Wood, 6 Bilebag | `VAJotunn_dualaxes` | ![blackmetal dualaxes icon](https://i.postimg.cc/fWj51fbP/jotun-dualaxes.png) |
+  | Jotuns Dualaxes | Blackforge | Mistlands | 35 Refined Eitr, 25 Iron, 14 Yggdrasil Wood, 6 Bilebag | `VAJotunn_dualaxes` | ![blackmetal dualaxes icon](https://i.postimg.cc/fWj51fbP/jotun-dualaxes.png) |
   | Nord Dualaxes | Blackforge, then Frost Foundry | Deep North | 1 Mould: Nord Dualaxes, 24 Bloodgold, 12 Timberwood | `VAGold_dualaxes` | ![nord dualaxes icon](https://i.postimg.cc/ZCyjLNy7/gold-dualaxes.png) |
   | Frostfire Dualaxes | Blackforge | Deep North | 1 Nord Dualaxes, 24 Bloodgold, 1 Frostfire Essence | `VAGold_dualaxes_frostfire` | ![frostfire dualaxes icon](https://i.postimg.cc/rzHQWjKL/gold-dualaxes-frostfire.png) |
   | Thunderblood Dualaxes | Blackforge | Deep North | 1 Nord Dualaxes, 24 Bloodgold, 1 Thunderblood Essence | `VAGold_dualaxes_thunderblood` | ![thunderblood dualaxes icon](https://i.postimg.cc/zVRpkhR2/gold-dualaxes-thunderblood.png) |
@@ -209,7 +210,7 @@ The ingredients shown are the default recipes; a server can change them in the c
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
   | Flint Greataxe | Workbench | Meadows | 8 Wood, 9 Flint | `VAFlint_greataxe` | ![flint greataxe icon](https://i.imgur.com/dPbaKtX.png) |
-  | Bronze Lumber Axe | Forge | Blackforest | 20 Corewood, 10 Bronze, 2 Deer Hide | `VAbronze_battleaxe` | ![bronze greataxe icon](https://i.postimg.cc/v839g0k3/bronze-axe-rebuild.png) |
+  | Timber Greataxe | Forge | Blackforest | 20 Corewood, 10 Bronze, 2 Deer Hide | `VAbronze_battleaxe` | ![bronze greataxe icon](https://i.postimg.cc/v839g0k3/bronze-axe-rebuild.png) |
   | Blackmetal Greataxe | Forge | Plains | 10 Finewood, 35 Black Metal, 5 Linen Thread | `VAblackmetal_2h_axe` | ![blackmetal greataxe icon](https://i.postimg.cc/2yYnjM0Z/blackmetal-2h-axe.png) |
   | Herkirs Wrath | Forge | Plains | 10 Finewood, 35 Black Metal, 5 Linen Thread, 4 Surtling Core | `VAblackmetal_battleaxe` | ![blackmetal greataxe icon](https://i.imgur.com/2H94zhh.png) |
   | Jotuns Greataxe | Blackforge | Mistlands | 30 Refined Eitr, 20 Iron, 14 Yggdrasil Wood, 6 Bilebag | `VAJotunn_2h_axe` | ![jotun greataxe icon](https://i.postimg.cc/TwtThW9J/jotun-2h-axe.png) |
@@ -228,12 +229,12 @@ The ingredients shown are the default recipes; a server can change them in the c
 
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-  | Iron knife | Forge | Swamp | 2 Wood, 12 Iron, 4 Leather Scraps | `VAdagger_iron` | ![iron dagger icon](https://i.postimg.cc/CxfC5ZQf/iron-dagger.png) |
-  | Hati knife | Blackforge | Mistlands | 4 Finewood, 8 Black Metal, 2 Iron | `VAdagger_blackmetal_mistlands` | ![hati knife icon](https://i.postimg.cc/5yBdfNMc/hatti-knife.png) |
+  | Iron Dagger | Forge | Swamp | 2 Wood, 12 Iron, 4 Leather Scraps | `VAdagger_iron` | ![iron dagger icon](https://i.postimg.cc/CxfC5ZQf/iron-dagger.png) |
+  | Hati | Blackforge | Mistlands | 4 Finewood, 8 Black Metal, 2 Iron | `VAdagger_blackmetal_mistlands` | ![hati knife icon](https://i.postimg.cc/5yBdfNMc/hatti-knife.png) |
   | Flametal knife | Blackforge | Ashlands | 10 Flametal, 2 Iron, 4 Ashwood, 4 Morgen Sinew | `VAdagger_meteor` | ![meteor dagger icon](https://i.postimg.cc/Xq8H2Zbv/meteor-dagger.png) |
-  | Flametal primal knife | Blackforge | Ashlands | 1 Flametal knife, 4 Flametal, 1 Jade | `VAdagger_meteor_nature` | ![meteor nature dagger icon](https://i.postimg.cc/nhpPw4jc/meteor-dagger-primal.png) |
-  | Flametal lightning knife | Blackforge | Ashlands | 1 Flametal knife, 4 Flametal, 1 Iolite | `VAdagger_meteor_lightning` | ![meteor lightning dagger icon](https://i.postimg.cc/gJCMy8bp/meteor-dagger-lightning.png) |
-  | Flametal blood knife | Blackforge | Ashlands | 1 Flametal knife, 4 Flametal, 1 Bloodstone | `VAdagger_meteor_blood` | ![meteor blood dagger icon](https://i.postimg.cc/sgmNFM7P/meteor-dagger-blood.png) |
+  | Primal Flametal Knife | Blackforge | Ashlands | 1 Flametal knife, 4 Flametal, 1 Jade | `VAdagger_meteor_nature` | ![meteor nature dagger icon](https://i.postimg.cc/nhpPw4jc/meteor-dagger-primal.png) |
+  | Thundering Flametal Knife | Blackforge | Ashlands | 1 Flametal knife, 4 Flametal, 1 Iolite | `VAdagger_meteor_lightning` | ![meteor lightning dagger icon](https://i.postimg.cc/gJCMy8bp/meteor-dagger-lightning.png) |
+  | Blood Flametal Knife | Blackforge | Ashlands | 1 Flametal knife, 4 Flametal, 1 Bloodstone | `VAdagger_meteor_blood` | ![meteor blood dagger icon](https://i.postimg.cc/sgmNFM7P/meteor-dagger-blood.png) |
 
   ---
 
@@ -242,15 +243,15 @@ The ingredients shown are the default recipes; a server can change them in the c
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
   | Flint knives | Workbench | Meadows | 4 Wood, 6 Flint, 2 Leather Scraps | `VADagger_Flint_2h` | ![flint daggers icon](https://i.postimg.cc/ryj3qHBt/2h-flint-knives.png) |
-  | Copper knives | Forge | Blackforest | 4 Corewood, 16 Copper, 4 Leather Scraps | `VAdagger_copper_2h` | ![rascal daggers icon](https://i.postimg.cc/yYN5xPKp/copper-knives-2h.png) |
-  | Iron knives | Forge | Swamp | 4 Wood, 16 Iron, 6 Leather Scraps | `VAdagger_iron_2h` | ![rogue daggers icon](https://i.postimg.cc/yN4mZVMp/iron-dagger-2h.png) |
+  | Copper Knives | Forge | Blackforest | 4 Corewood, 16 Copper, 4 Leather Scraps | `VAdagger_copper_2h` | ![rascal daggers icon](https://i.postimg.cc/yYN5xPKp/copper-knives-2h.png) |
+  | Iron Knives | Forge | Swamp | 4 Wood, 16 Iron, 6 Leather Scraps | `VAdagger_iron_2h` | ![rogue daggers icon](https://i.postimg.cc/yN4mZVMp/iron-dagger-2h.png) |
   | Chitin knives | Workbench | Swamp | 6 Finewood, 32 Chitin, 8 Leather Scraps | `VAdagger_chitin_2h` | ![chitin knives icon](https://i.postimg.cc/DwyFtGfT/chitin-knives.png) |
   | Silver knives | Forge | Mountain | 4 Wood, 12 Silver, 4 Iron, 6 Leather Scraps | `VAdagger_silver_2h` | ![blackguard runic daggers icon](https://i.postimg.cc/7L3g1FDH/silver-dagger-2h.png) |
   | Blackmetal knives | Forge | Plains | 8 Finewood, 20 Black Metal, 10 Linen Thread | `VAknife_blackmetal` | ![blackmetal icon 2h](https://i.postimg.cc/ZY9GTHLb/2h-blackmetal-knives.png) |
-  | Assassins knives | Blackforge | Ashlands | 14 Flametal, 2 Iron, 6 Ashwood, 4 Morgen Sinew | `VAdagger_meteor_2h` | ![meteor dagger icon 2h](https://i.postimg.cc/pTWNZtNR/2h-meteor-daggers.png) |
-  | Assassins primal knives | Blackforge | Ashlands | 1 Assassins knives, 8 Flametal, 1 Jade | `VAdagger_meteor_2h_nature` | ![meteor nature dagger icon 2h](https://i.postimg.cc/jjjkRR4p/meteor-dagger-primal-2h.png) |
-  | Assassins lightning knives | Blackforge | Ashlands | 1 Assassins knives, 8 Flametal, 1 Iolite | `VAdagger_meteor_2h_lightning` | ![meteor lightning dagger icon 2h](https://i.postimg.cc/FRdWJGqG/meteor-dagger-lightning-2h.png) |
-  | Assassins blood knives | Blackforge | Ashlands | 1 Assassins knives, 8 Flametal, 1 Bloodstone | `VAdagger_meteor_2h_blood` | ![meteor blood dagger icon 2h](https://i.postimg.cc/yNrpd2fk/meteor-dagger-blood-2h.png) |
+  | Assassin Knives | Blackforge | Ashlands | 14 Flametal, 2 Iron, 6 Ashwood, 4 Morgen Sinew | `VAdagger_meteor_2h` | ![meteor dagger icon 2h](https://i.postimg.cc/pTWNZtNR/2h-meteor-daggers.png) |
+  | Assassin Primal Knives | Blackforge | Ashlands | 1 Assassin Knives, 8 Flametal, 1 Jade | `VAdagger_meteor_2h_nature` | ![meteor nature dagger icon 2h](https://i.postimg.cc/jjjkRR4p/meteor-dagger-primal-2h.png) |
+  | Assassin Thunder Knives | Blackforge | Ashlands | 1 Assassin Knives, 8 Flametal, 1 Iolite | `VAdagger_meteor_2h_lightning` | ![meteor lightning dagger icon 2h](https://i.postimg.cc/FRdWJGqG/meteor-dagger-lightning-2h.png) |
+  | Assassin Blood Knives | Blackforge | Ashlands | 1 Assassin Knives, 8 Flametal, 1 Bloodstone | `VAdagger_meteor_2h_blood` | ![meteor blood dagger icon 2h](https://i.postimg.cc/yNrpd2fk/meteor-dagger-blood-2h.png) |
   | Nord Daggers | Blackforge, then Frost Foundry | Deep North | 1 Mould: Nord Daggers, 24 Bloodgold, 12 Timberwood | `VAknife_gold` | ![nord daggers icon](https://i.postimg.cc/w7sFkNsG/gold-dualknives.png) |
   | Frostfire Daggers | Blackforge | Deep North | 1 Nord Daggers, 24 Bloodgold, 1 Frostfire Essence | `VAknife_gold_frostfire` | ![frostfire daggers icon](https://i.postimg.cc/8jrwbvrx/gold-dualknives-frostfire.png) |
   | Thunderblood Daggers | Blackforge | Deep North | 1 Nord Daggers, 24 Bloodgold, 1 Thunderblood Essence | `VAknife_gold_thunderblood` | ![thunderblood daggers icon](https://i.postimg.cc/nCQT1mQ6/gold-dualknives-thunderblood.png) |
@@ -265,12 +266,12 @@ The ingredients shown are the default recipes; a server can change them in the c
 
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-  | Wood Crossbow | Workbench | Meadows | 30 Wood, 10 Resin, 2 Deer Hide | `VACrossbowWood` | ![bronze crossbow icon](https://i.postimg.cc/02nGsdBH/wood-Crossbow.png) |
+  | Crude Wood Crossbow | Workbench | Meadows | 30 Wood, 10 Resin, 2 Deer Hide | `VACrossbowWood` | ![bronze crossbow icon](https://i.postimg.cc/02nGsdBH/wood-Crossbow.png) |
   | Bronze Crossbow | Forge | Blackforest | 10 Finewood, 10 Corewood, 4 Bronze, 2 Deer Hide | `VACrossbowBronze` | ![bronze crossbow icon](https://i.imgur.com/GkWbooT.png) |
   | Iron Crossbow | Forge | Swamp | 5 Ancient Bark, 20 Finewood, 10 Iron, 2 Iron Nails | `VACrossbowIron` | ![bronze arbalist icon](https://i.postimg.cc/QCCMz0sb/iron-crossbow.png) |
   | Draugr Claw | Forge | Mountain | 5 Guck, 20 Ancient Bark, 12 Silver, 2 Iron Nails | `VACrossbowSilver` | ![bronze arbalist icon](https://i.postimg.cc/Hxb5PQMz/silver-crossbow.png) |
   | Blackmetal Crossbow | Forge | Plains | 16 Finewood, 20 Black Metal, 6 Linen Thread, 4 Iron | `VACrossbowBlackmetal` | ![blackmetal crossbow](https://i.postimg.cc/nrkpFR0Q/blackmetal-crossbow.png) |
-  | Bronze Arbalist | Forge | Plains | 10 Ancient Bark, 20 Bronze, 5 Red Jute, 2 Silver | `VAArbalistBronze` | ![bronze arbalist icon](https://i.imgur.com/iuk67H0.png) |
+  | Bronze Reinforced Crossbow | Forge | Plains | 10 Ancient Bark, 20 Bronze, 5 Red Jute, 2 Silver | `VAArbalistBronze` | ![bronze arbalist icon](https://i.imgur.com/iuk67H0.png) |
 
   *Note the Bronze Arbalist is uncraftable by default*
 
@@ -295,7 +296,7 @@ The ingredients shown are the default recipes; a server can change them in the c
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
   | Bronze sledge | Forge | Blackforest | 8 Bronze, 25 Stone, 6 Troll Hide, 4 Corewood | `VABronzeSledge` | ![Bronze sledge icon](https://i.postimg.cc/4yMhXkZK/bronze-sledge.png) |
   | Silver sledge | Forge | Mountain | 10 Corewood, 30 Silver, 4 Ymir Flesh, 1 Fenring Trophy | `VASilverSledge` | ![silver sledge icon](https://i.postimg.cc/RVCP5H7M/silver-sledge.png) |
-  | Skyshatter | Forge | Plains | 10 Finewood, 30 Black Metal, 5 Linen Thread, 4 Thunder Stone | `VAblackmetal_sledge` | ![blackmetal sledge icon](https://i.imgur.com/ChVYaYS.png) |
+  | Sky Shatterer | Forge | Plains | 10 Finewood, 30 Black Metal, 5 Linen Thread, 4 Thunder Stone | `VAblackmetal_sledge` | ![blackmetal sledge icon](https://i.imgur.com/ChVYaYS.png) |
   | Flametal Sledge | Blackforge | Ashlands | 30 Flametal, 4 Iron, 6 Refined Eitr, 12 Ashwood | `VAflametal_sledge` | ![Flametal Sledge icon](https://i.postimg.cc/fRkfScXC/flametal-sledge.png) |
   | Thundermaker | Blackforge | Ashlands | 1 Flametal Sledge, 8 Flametal, 5 Ashwood, 1 Iolite | `VAflametal_sledge_lightning` | ![Flametal Sledge lightning icon](https://i.postimg.cc/sgB5gVdS/flametal-sledge-lightning.png) |
   | Earthshaker | Blackforge | Ashlands | 1 Flametal Sledge, 8 Flametal, 5 Ashwood, 1 Jade | `VAflametal_sledge_nature` | ![Flametal Sledge nature icon](https://i.postimg.cc/WzbkLVwF/flametal-sledge-nature.png) |
@@ -343,9 +344,9 @@ The ingredients shown are the default recipes; a server can change them in the c
 
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-  | Serpent Scale Buckler | Forge | Swamp | 8 Finewood, 2 Iron, 6 Serpent Scale | `VAserpent_buckler` | ![serpent scale buckler icon](https://i.imgur.com/jtB6efS.png) |
-  | Silver tower shield | Forge | Mountain | 15 Finewood, 10 Silver, 1 Ulv Trophy | `VAsilver_tower` | ![silver wolf tower shield icon](https://i.postimg.cc/L6yxH8Dj/silver-tower-shield.png) |
-  | Dverger Towershield | Blackforge | Mistlands | 20 Black Marble, 12 Yggdrasil Wood, 1 Black Core, 14 Copper | `VAdverger_tower` | ![blackmarble tower shield](https://i.postimg.cc/tC8q78wD/dverger-towershield.png) |
+  | Serpent Scaled Shield | Forge | Swamp | 8 Finewood, 2 Iron, 6 Serpent Scale | `VAserpent_buckler` | ![serpent scale buckler icon](https://i.imgur.com/jtB6efS.png) |
+  | Silver Tower Shield | Forge | Mountain | 15 Finewood, 10 Silver, 1 Ulv Trophy | `VAsilver_tower` | ![silver wolf tower shield icon](https://i.postimg.cc/L6yxH8Dj/silver-tower-shield.png) |
+  | Blackmarble Tower Shield | Blackforge | Mistlands | 20 Black Marble, 12 Yggdrasil Wood, 1 Black Core, 14 Copper | `VAdverger_tower` | ![blackmarble tower shield](https://i.postimg.cc/tC8q78wD/dverger-towershield.png) |
 
 </details>
 
@@ -359,7 +360,7 @@ The ingredients shown are the default recipes; a server can change them in the c
   | Flint Greatsword | Workbench | Meadows | 4 Wood, 9 Flint | `VAFlint_Greatsword` | ![flint greatsword icon](https://i.imgur.com/IWwo2x0.png) |
   | Bronze Greatsword | Forge | Blackforest | 4 Corewood, 20 Bronze, 3 Deer Hide | `VAbronze_greatsword` | ![bronze greatsword icon](https://i.postimg.cc/bYmChnN3/bronze-greatsword-reforged.png) |
   | Iron Greatsword | Forge | Swamp | 15 Ancient Bark, 30 Iron, 4 Leather Scraps | `VAiron_greatsword` | ![iron greatsword icon](https://i.postimg.cc/tTySXtxm/iron-greatsword-reforged.png) |
-  | Silver Greatsword | Forge | Mountain | 10 Wood, 45 Silver, 5 Iron, 3 Leather Scraps | `VAsilver_greatsword` | ![silver greatsword icon](https://i.postimg.cc/cJGTmMX4/silver-greatsword-reforged.png) |
+  | Silver Runic Greatsword | Forge | Mountain | 10 Wood, 45 Silver, 5 Iron, 3 Leather Scraps | `VAsilver_greatsword` | ![silver greatsword icon](https://i.postimg.cc/cJGTmMX4/silver-greatsword-reforged.png) |
   | Blackmetal Greatsword | Forge | Plains | 30 Black Metal, 10 Linen Thread, 6 Finewood | `VABlackmetal_greatsword` | ![blackmetal greatsword icon](https://i.postimg.cc/VkrH4Nw4/blackmetal-greatsword.png) |
 
   ---
@@ -416,6 +417,11 @@ The ingredients shown are the default recipes; a server can change them in the c
   | Flint knuckles | Workbench | Meadows | 4 Wood, 4 Flint, 2 Leather Scraps | `VAFist_Flint` | ![flint knuckles](https://i.imgur.com/IhPPv7q.png) |
   | Bronze knuckles | Forge | BlackForest | 4 Corewood, 6 Bronze, 4 Leather Scraps | `VAFist_Bronze` | ![bronze knuckles](https://i.imgur.com/PEYLGow.png) |
   | Iron knuckles | Forge | Swamp | 4 Wood, 12 Iron, 6 Leather Scraps | `VAFist_Iron` | ![iron knuckles](https://i.imgur.com/Y1TkBxk.png) |
+  | Dvergr Knuckles | Blackforge | Mistlands | 10 Black Metal, 6 Iron, 4 Blue Jute, 6 Refined Eitr | `VAFist_Dvergr` | ![dvergr knuckles](https://github.com/MidnightsFX/Valheim_Armory/blob/master/ValheimArmoryArt/icons/dvergr_fists.png?raw=true) |
+  | Colossus Fists | Blackforge | Ashlands | 14 Flametal, 4 Black Metal, 4 Morgen Sinew | `VAFist_Flametal` | ![flametal fists](https://github.com/MidnightsFX/Valheim_Armory/blob/master/ValheimArmoryArt/icons/flametal_fists.png?raw=true) |
+  | Primal Rams | Blackforge | Ashlands | 1 Colossus Fists, 8 Flametal, 1 Jade | `VAFist_Flametal_nature` | ![flametal fists nature](https://github.com/MidnightsFX/Valheim_Armory/blob/master/ValheimArmoryArt/icons/flametal_fists_nature.png?raw=true) |
+  | Thunder Spikes | Blackforge | Ashlands | 1 Colossus Fists, 8 Flametal, 1 Iolite | `VAFist_Flametal_lightning` | ![flametal fists lightning](https://github.com/MidnightsFX/Valheim_Armory/blob/master/ValheimArmoryArt/icons/flametal_fists_lightning.png?raw=true) |
+  | Blood Talons | Blackforge | Ashlands | 1 Colossus Fists, 8 Flametal, 1 Bloodstone | `VAFist_Flametal_blood` | ![flametal fists blood](https://github.com/MidnightsFX/Valheim_Armory/blob/master/ValheimArmoryArt/icons/flametal_fists_blood.png?raw=true) |
 
 </details>
 
@@ -450,7 +456,7 @@ The ingredients shown are the default recipes; a server can change them in the c
 
   | Name | Crafted At | Stage | Ingredients | prefab | Icon |
   | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-  | Blood bone battlepick | forge | BlackForest | 12 Corewood, 20 Bone Fragments, 4 Bronze, 2 Skeleton Trophy | `VABlood_Bones_pickaxe` | ![blood bone battlepick](https://i.imgur.com/W18gjEx.png) |
+  | Blood Bone Battlepick | forge | BlackForest | 12 Corewood, 20 Bone Fragments, 4 Bronze, 2 Skeleton Trophy | `VABlood_Bones_pickaxe` | ![blood bone battlepick](https://i.imgur.com/W18gjEx.png) |
   | Blood bone bow | forge | Mountains | 10 Ancient Bark, 10 Silver, 20 Bone Fragments, 2 Ulv Trophy | `VABlood_bone_bow` | ![blood bone bow](https://i.imgur.com/nBN4Jac.png) |
   | Carapace bone bow | Magetable | Mistlands | 14 Yggdrasil Wood, 10 Iron, 24 Carapace, 2 Tick Trophy | `VAHeavy_Blood_Bone_Bow` | ![carapace bone bow](https://i.postimg.cc/SKF5vQY7/blood-bone-bow-heavy.png) |
   | Soulstealer | Magetable | Ashlands | 18 Flametal, 24 Ashwood, 2 Bloodstone, 1 Dvergr Extractor | `VASoulStealer` | ![soulstealer](https://i.postimg.cc/PrvhG2JY/soulstealer.png) |
@@ -512,8 +518,8 @@ Configured in the `Mould Loot` config section (server synced): `EnableMouldLoot`
 
 | Weapon | Vanilla mould it is found with |
 | ----------- | ----------- |
-| Nord Daggers (config section `Knives - Bloodgold Knives`) | Mould: Nord Dagger (`MoldKnife`) |
-| Nord Dualaxes (config section `Axes - Gold Dualaxes`) | Mould: Nord Axe (`MoldAxe`) |
+| Nord Daggers (config section `Knives - Nord Daggers`) | Mould: Nord Dagger (`MoldKnife`) |
+| Nord Dualaxes (config section `Axes - Nord Dualaxes`) | Mould: Nord Axe (`MoldAxe`) |
 | Dual Nord Sword (config section `Swords - Dual Nord Sword`) | Mould: Nord Sword (`MoldSword`) |
 | Dual Nord Mace (config section `Maces - Dual Nord Mace`) | Mould: Nord Mace (`MoldMace`) |
 
@@ -584,6 +590,11 @@ Please report any issues you encounter on the [github issue tracker](https://git
 * Jotun community for answering some silly questions :)
 * The Valheim team at Irongate which makes all of this possible!
 * Unity Ultimate VFX for some or partial visual effects
+
+<!--
+AI_Assisted_Creation: This assembly was partially or fully created with the assistance of generative AI (Claude Code, using Anthropic's Claude models).
+AI_Model_Vendor: Anthropic
+-->
 
 ---
 

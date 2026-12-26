@@ -261,7 +261,8 @@ namespace ValheimArmory
 
             // Silver Ice Bolt						forge lvl 3
             ItemDefinition Frost_Bolt = new ItemDefinition();
-            Frost_Bolt.Name = "Frost Bolt";
+            Frost_Bolt.Name = "Silver Frost Bolt";
+            Frost_Bolt.LegacyName = "Frost Bolt";
             Frost_Bolt.Category = ItemCategory.Arrows;
             Frost_Bolt.Prefab = "VAbolt_frost";
             Frost_Bolt.Icon = "ice_bolt";
@@ -286,7 +287,8 @@ namespace ValheimArmory
 
             // Iron Surtling bolt					forge lvl 2
             ItemDefinition Surtling_Core_Bolt = new ItemDefinition();
-            Surtling_Core_Bolt.Name = "Surtling Core Bolt";
+            Surtling_Core_Bolt.Name = "Surtling Fire Bolt";
+            Surtling_Core_Bolt.LegacyName = "Surtling Core Bolt";
             Surtling_Core_Bolt.Category = ItemCategory.Arrows;
             Surtling_Core_Bolt.Prefab = "VASurtlingBolt";
             Surtling_Core_Bolt.Icon = "surtling_bolt";
@@ -476,7 +478,8 @@ namespace ValheimArmory
 
             // Bronze Arbalist
             ItemDefinition Bronze_Arbelist = new ItemDefinition();
-            Bronze_Arbelist.Name = "Bronze Arbelist";
+            Bronze_Arbelist.Name = "Bronze Reinforced Crossbow";
+            Bronze_Arbelist.LegacyName = "Bronze Arbelist";
             Bronze_Arbelist.Category = ItemCategory.Bows;
             Bronze_Arbelist.Prefab = "VAArbalistBronze";
             Bronze_Arbelist.Icon = "bronze_crossbow_upright";
@@ -545,7 +548,8 @@ namespace ValheimArmory
 
             // Silver Crossbow
             ItemDefinition SilverCrossbow = new ItemDefinition();
-            SilverCrossbow.Name = "Silver Crossbow";
+            SilverCrossbow.Name = "Draugr Claw";
+            SilverCrossbow.LegacyName = "Silver Crossbow";
             SilverCrossbow.Category = ItemCategory.Bows;
             SilverCrossbow.Prefab = "VACrossbowSilver";
             SilverCrossbow.Icon = "silver_crossbow";
@@ -615,7 +619,8 @@ namespace ValheimArmory
 
             // Antler Bow
             ItemDefinition Eikthyrs_Bow = new ItemDefinition();
-            Eikthyrs_Bow.Name = "Eikthyrs Bow";
+            Eikthyrs_Bow.Name = "Antler Bow";
+            Eikthyrs_Bow.LegacyName = "Eikthyrs Bow";
             Eikthyrs_Bow.Category = ItemCategory.Bows;
             Eikthyrs_Bow.Prefab = "VAAntler_Bow";
             Eikthyrs_Bow.Icon = "antler_bow";
@@ -686,7 +691,8 @@ namespace ValheimArmory
 
             // Wood Crossbow
             ItemDefinition WoodCrossbow = new ItemDefinition();
-            WoodCrossbow.Name = "Wood Crossbow";
+            WoodCrossbow.Name = "Crude Wood Crossbow";
+            WoodCrossbow.LegacyName = "Wood Crossbow";
             WoodCrossbow.Category = ItemCategory.Bows;
             WoodCrossbow.Prefab = "VACrossbowWood";
             WoodCrossbow.Icon = "woodCrossbow";
@@ -719,7 +725,8 @@ namespace ValheimArmory
 
             // Elder Crossbow
             ItemDefinition Elders_Reach = new ItemDefinition();
-            Elders_Reach.Name = "Elders Reach";
+            Elders_Reach.Name = "Vine Crossbow";
+            Elders_Reach.LegacyName = "Elders Reach";
             Elders_Reach.Category = ItemCategory.Bows;
             Elders_Reach.Prefab = "VACrossbowElder";
             Elders_Reach.Icon = "elder_crossbow";
@@ -755,7 +762,8 @@ namespace ValheimArmory
 
             // Moder Crossbow
             ItemDefinition Moder_Crossbow = new ItemDefinition();
-            Moder_Crossbow.Name = "Moder Crossbow (Legacy)";
+            Moder_Crossbow.Name = "Dragonfrost Crossbow (Legacy)";
+            Moder_Crossbow.LegacyName = "Moder Crossbow (Legacy)";
             Moder_Crossbow.Category = ItemCategory.Bows;
             Moder_Crossbow.Prefab = "VACrossbowModer";
             Moder_Crossbow.Icon = "moder_crossbow";
@@ -792,7 +800,8 @@ namespace ValheimArmory
             Loader.AddDefinition(Moder_Crossbow);
 
             ItemDefinition Moder_Crossbow_New = new ItemDefinition();
-            Moder_Crossbow_New.Name = "Moder Crossbow";
+            Moder_Crossbow_New.Name = "Dragonfrost Crossbow";
+            Moder_Crossbow_New.LegacyName = "Moder Crossbow";
             Moder_Crossbow_New.Category = ItemCategory.Bows;
             Moder_Crossbow_New.Prefab = "VACrossbowModerNew";
             Moder_Crossbow_New.Icon = "moder_crossbow_new";
@@ -828,7 +837,8 @@ namespace ValheimArmory
 
             // Queen Bow
             ItemDefinition Queens_Greatbow = new ItemDefinition();
-            Queens_Greatbow.Name = "Queens Greatbow";
+            Queens_Greatbow.Name = "Pincer Greatbow";
+            Queens_Greatbow.LegacyName = "Queens Greatbow";
             Queens_Greatbow.Category = ItemCategory.Bows;
             Queens_Greatbow.Prefab = "VAQueen_bow";
             Queens_Greatbow.Icon = "queen_bow";
@@ -872,7 +882,8 @@ namespace ValheimArmory
             Logger.LogInfo("Loading Swords");
             // Fader Sword
             ItemDefinition FaderSword = new ItemDefinition();
-            FaderSword.Name = "Faders Sword";
+            FaderSword.Name = "Dreadfire Sword";
+            FaderSword.LegacyName = "Faders Sword";
             FaderSword.Category = ItemCategory.Swords;
             FaderSword.Prefab = "VASwordFader";
             FaderSword.Icon = "fader_sword";
@@ -911,7 +922,8 @@ namespace ValheimArmory
 
             // Faders Greatsword
             ItemDefinition FaderGreatsword = new ItemDefinition();
-            FaderGreatsword.Name = "Faders Greatsword";
+            FaderGreatsword.Name = "Dreadfire Greatsword";
+            FaderGreatsword.LegacyName = "Faders Greatsword";
             FaderGreatsword.Category = ItemCategory.Swords;
             FaderGreatsword.Prefab = "VAGreatswordFader";
             FaderGreatsword.Icon = "fader_greatsword";
@@ -1019,7 +1031,8 @@ namespace ValheimArmory
 
             // Antler Sword
             ItemDefinition Eikthyrs_Sword = new ItemDefinition();
-            Eikthyrs_Sword.Name = "Eikthyrs Sword";
+            Eikthyrs_Sword.Name = "Antler Sword";
+            Eikthyrs_Sword.LegacyName = "Eikthyrs Sword";
             Eikthyrs_Sword.Category = ItemCategory.Swords;
             Eikthyrs_Sword.Prefab = "VAAntler_Sword";
             Eikthyrs_Sword.Icon = "antler_sword";
@@ -1056,9 +1069,49 @@ namespace ValheimArmory
             };
             Loader.AddDefinition(Eikthyrs_Sword);
 
+            // Antler Greatsword
+            ItemDefinition Eikthyrs_Greatsword = new ItemDefinition();
+            Eikthyrs_Greatsword.Name = "Antler Greatsword";
+            Eikthyrs_Greatsword.Category = ItemCategory.Swords;
+            Eikthyrs_Greatsword.Prefab = "VAAntler_greatsword";
+            Eikthyrs_Greatsword.Icon = "antler_greatsword";
+            Eikthyrs_Greatsword.CraftedAt = "piece_workbench";
+            Eikthyrs_Greatsword.UpgraderResource = "Upgrader1Weapon";
+            Eikthyrs_Greatsword.CraftAmount = 1;
+            Eikthyrs_Greatsword.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
+                { ItemStat.slash, new ItemStatConfig{ Default_value = 28, Min =  0, Max =  200 } },
+                { ItemStat.slash_per_level, new ItemStatConfig{ Default_value = 3, Min =  0, Max =  50 } },
+                { ItemStat.blunt, new ItemStatConfig{ Default_value = 8, Min =  0, Max =  200 } },
+                { ItemStat.blunt_per_level, new ItemStatConfig{ Default_value = 2, Min =  0, Max =  50 } },
+                { ItemStat.lightning, new ItemStatConfig{ Default_value = 10, Min =  0, Max =  200 } },
+                { ItemStat.lightning_per_level, new ItemStatConfig{ Default_value = 1, Min =  0, Max =  50 } },
+                { ItemStat.attack_force, new ItemStatConfig{ Default_value = 55, Min =  0, Max =  160 } },
+                { ItemStat.block_armor, new ItemStatConfig{ Default_value = 15, Min =  0, Max =  150 } },
+                { ItemStat.block_force, new ItemStatConfig{ Default_value = 50, Min =  0, Max =  120 } },
+                { ItemStat.durability, new ItemStatConfig{ Default_value = 200, Min =  0, Max =  400 } },
+                { ItemStat.durability_per_level, new ItemStatConfig{ Default_value = 50, Min =  0, Max =  150 } },
+                { ItemStat.primary_attack_stamina, new ItemStatConfig{ Default_value = 12, Min =  1, Max =  50 } },
+                { ItemStat.secondary_attack_stamina, new ItemStatConfig{ Default_value = 24, Min =  1, Max =  50 } },
+                { ItemStat.primary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.secondary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.block_adrenaline, new ItemStatConfig{ Default_value = 2, Min = 0, Max = 25 } },
+                { ItemStat.parry_adrenaline, new ItemStatConfig{ Default_value = 5, Min = 0, Max = 25 } },
+            };
+            Eikthyrs_Greatsword.Recipe = new RecipeDefinition
+            {
+                RecipeItems = new List<RecipeIngredient> {
+                    new RecipeIngredient { Prefab = "FineWood", Amount = 15, UpgradeCost = 0 },
+                    new RecipeIngredient { Prefab = "Resin", Amount = 30, UpgradeCost = 15 },
+                    new RecipeIngredient { Prefab = "HardAntler", Amount = 3, UpgradeCost = 3 },
+                    new RecipeIngredient { Prefab = "TrophyEikthyr", Amount = 1, UpgradeCost = 1 },
+                }
+            };
+            Loader.AddDefinition(Eikthyrs_Greatsword);
+
             // Vine Sword
             ItemDefinition Elders_Balance = new ItemDefinition();
-            Elders_Balance.Name = "Elders Balance";
+            Elders_Balance.Name = "Vine Sword";
+            Elders_Balance.LegacyName = "Elders Balance";
             Elders_Balance.Category = ItemCategory.Swords;
             Elders_Balance.Prefab = "VAVine_Sword";
             Elders_Balance.Icon = "vine_sword";
@@ -1096,7 +1149,8 @@ namespace ValheimArmory
 
             // Moders Sword
             ItemDefinition Moders_Grasp = new ItemDefinition();
-            Moders_Grasp.Name = "Moders Grasp";
+            Moders_Grasp.Name = "Dragonfrost Sword";
+            Moders_Grasp.LegacyName = "Moders Grasp";
             Moders_Grasp.Category = ItemCategory.Swords;
             Moders_Grasp.Prefab = "VASwordModer";
             Moders_Grasp.Icon = "moder_sword";
@@ -1137,7 +1191,8 @@ namespace ValheimArmory
 
             // Moders Greatsword
             ItemDefinition Moders_Greatsword = new ItemDefinition();
-            Moders_Greatsword.Name = "Moders Greatsword";
+            Moders_Greatsword.Name = "Dragonfrost Greatsword";
+            Moders_Greatsword.LegacyName = "Moders Greatsword";
             Moders_Greatsword.Category = ItemCategory.Swords;
             Moders_Greatsword.Prefab = "VAModer_greatsword";
             Moders_Greatsword.Icon = "moder_greatsword";
@@ -1246,7 +1301,8 @@ namespace ValheimArmory
 
             // Silver Greatsword
             ItemDefinition Silver_Greatsword = new ItemDefinition();
-            Silver_Greatsword.Name = "Silver Greatsword";
+            Silver_Greatsword.Name = "Silver Runic Greatsword";
+            Silver_Greatsword.LegacyName = "Silver Greatsword";
             Silver_Greatsword.Category = ItemCategory.Swords;
             Silver_Greatsword.Prefab = "VAsilver_greatsword";
             Silver_Greatsword.Icon = "silver_greatsword_reforged";
@@ -1283,7 +1339,8 @@ namespace ValheimArmory
 
             // Bonemass Greatsword
             ItemDefinition Bm_sword = new ItemDefinition();
-            Bm_sword.Name = "Bonemasses Sword";
+            Bm_sword.Name = "Bonerot Sword";
+            Bm_sword.LegacyName = "Bonemasses Sword";
             Bm_sword.Category = ItemCategory.Swords;
             Bm_sword.Prefab = "VABonemassSword";
             Bm_sword.Icon = "bonemass_sword";
@@ -1322,7 +1379,8 @@ namespace ValheimArmory
 
             // Bonemass Greatsword
             ItemDefinition Bonemasses_Greatsword = new ItemDefinition();
-            Bonemasses_Greatsword.Name = "Bonemasses Greatsword";
+            Bonemasses_Greatsword.Name = "Bonerot Greatsword";
+            Bonemasses_Greatsword.LegacyName = "Bonemasses Greatsword";
             Bonemasses_Greatsword.Category = ItemCategory.Swords;
             Bonemasses_Greatsword.Prefab = "VABonemassGreatsword";
             Bonemasses_Greatsword.Icon = "bonemass_greatsword";
@@ -1361,7 +1419,8 @@ namespace ValheimArmory
 
             // Yagluth Greatsword
             ItemDefinition Yagluths_Greatsword = new ItemDefinition();
-            Yagluths_Greatsword.Name = "Yagluths Greatsword";
+            Yagluths_Greatsword.Name = "Goblin King Greatsword";
+            Yagluths_Greatsword.LegacyName = "Yagluths Greatsword";
             Yagluths_Greatsword.Category = ItemCategory.Swords;
             Yagluths_Greatsword.Prefab = "VAYagluth_greatsword";
             Yagluths_Greatsword.Icon = "yagluth_greatsword";
@@ -1468,7 +1527,8 @@ namespace ValheimArmory
 
             // Queen Greatsword
             ItemDefinition Queen_Greatsword = new ItemDefinition();
-            Queen_Greatsword.Name = "Queen Greatsword";
+            Queen_Greatsword.Name = "Pincer Greatsword";
+            Queen_Greatsword.LegacyName = "Queen Greatsword";
             Queen_Greatsword.Category = ItemCategory.Swords;
             Queen_Greatsword.Prefab = "VAQueen_greatsword";
             Queen_Greatsword.Icon = "queen_greatsword";
@@ -1508,7 +1568,8 @@ namespace ValheimArmory
 
             // Queen sword
             ItemDefinition Queen_Sword = new ItemDefinition();
-            Queen_Sword.Name = "Queen Sword";
+            Queen_Sword.Name = "Carapace Sword";
+            Queen_Sword.LegacyName = "Queen Sword";
             Queen_Sword.Category = ItemCategory.Swords;
             Queen_Sword.Prefab = "VASwordQueen";
             Queen_Sword.Icon = "queen_sword";
@@ -1630,7 +1691,8 @@ namespace ValheimArmory
 
             // Flint Dualaxes
             ItemDefinition Flint_dualaxes = new ItemDefinition();
-            Flint_dualaxes.Name = "Flint dualaxes";
+            Flint_dualaxes.Name = "Flint Doubleaxes";
+            Flint_dualaxes.LegacyName = "Flint dualaxes";
             Flint_dualaxes.Category = ItemCategory.Axes;
             Flint_dualaxes.Prefab = "VAFlint_dualaxes";
             Flint_dualaxes.Icon = "flint_dualaxes";
@@ -1668,7 +1730,8 @@ namespace ValheimArmory
 
             // Bronze Battleaxe
             ItemDefinition Bronze_Lumber_Axe = new ItemDefinition();
-            Bronze_Lumber_Axe.Name = "Bronze Lumber Axe";
+            Bronze_Lumber_Axe.Name = "Timber Greataxe";
+            Bronze_Lumber_Axe.LegacyName = "Bronze Lumber Axe";
             Bronze_Lumber_Axe.Category = ItemCategory.Axes;
             Bronze_Lumber_Axe.Prefab = "VAbronze_battleaxe";
             Bronze_Lumber_Axe.Icon = "bronze_axe_rebuild";
@@ -1706,7 +1769,8 @@ namespace ValheimArmory
 
             // Bronze Dualaxes
             ItemDefinition Bronze_dualaxes = new ItemDefinition();
-            Bronze_dualaxes.Name = "Bronze dualaxes";
+            Bronze_dualaxes.Name = "Bronze Doubleaxes";
+            Bronze_dualaxes.LegacyName = "Bronze dualaxes";
             Bronze_dualaxes.Category = ItemCategory.Axes;
             Bronze_dualaxes.Prefab = "VABronze_dualaxes";
             Bronze_dualaxes.Icon = "bronze_dualaxes";
@@ -1744,7 +1808,8 @@ namespace ValheimArmory
 
             // Iron Dualaxes
             ItemDefinition Iron_dualaxes = new ItemDefinition();
-            Iron_dualaxes.Name = "Iron dualaxes";
+            Iron_dualaxes.Name = "Iron Doubleaxes";
+            Iron_dualaxes.LegacyName = "Iron dualaxes";
             Iron_dualaxes.Category = ItemCategory.Axes;
             Iron_dualaxes.Prefab = "VAIron_dualaxes";
             Iron_dualaxes.Icon = "iron_dualaxes";
@@ -1782,7 +1847,8 @@ namespace ValheimArmory
 
             // Bonemass Axe
             ItemDefinition Bonemass_Axe = new ItemDefinition();
-            Bonemass_Axe.Name = "Bonemasses Axe";
+            Bonemass_Axe.Name = "Bonerot Axe";
+            Bonemass_Axe.LegacyName = "Bonemasses Axe";
             Bonemass_Axe.Category = ItemCategory.Axes;
             Bonemass_Axe.Prefab = "VABone_axe";
             Bonemass_Axe.Icon = "bonemass_axe";
@@ -1825,7 +1891,8 @@ namespace ValheimArmory
 
             // Bonemass Dualaxes
             ItemDefinition BonemassDualaxes = new ItemDefinition();
-            BonemassDualaxes.Name = "Bonemasses Dualaxes";
+            BonemassDualaxes.Name = "Bonerot dualaxes";
+            BonemassDualaxes.LegacyName = "Bonemasses Dualaxes";
             BonemassDualaxes.Category = ItemCategory.Axes;
             BonemassDualaxes.Prefab = "VABone_dualaxes";
             BonemassDualaxes.Icon = "bonerot_dualaxes";
@@ -1989,7 +2056,8 @@ namespace ValheimArmory
 
             // Moder Dualaxes
             ItemDefinition Moder_Dualaxes = new ItemDefinition();
-            Moder_Dualaxes.Name = "Moder dualaxes";
+            Moder_Dualaxes.Name = "Dragonfrost Dualaxes";
+            Moder_Dualaxes.LegacyName = "Moder dualaxes";
             Moder_Dualaxes.Category = ItemCategory.Axes;
             Moder_Dualaxes.Prefab = "VAModer_dualaxes";
             Moder_Dualaxes.Icon = "moder_dualaxes";
@@ -2106,7 +2174,8 @@ namespace ValheimArmory
 
             // Jotun Dual Axes
             ItemDefinition Jotun_dualaxes = new ItemDefinition();
-            Jotun_dualaxes.Name = "Jotun dualaxes";
+            Jotun_dualaxes.Name = "Jotuns Dualaxes";
+            Jotun_dualaxes.LegacyName = "Jotun dualaxes";
             Jotun_dualaxes.Category = ItemCategory.Axes;
             Jotun_dualaxes.Prefab = "VAJotunn_dualaxes";
             Jotun_dualaxes.Icon = "jotun_dualaxes";
@@ -2188,7 +2257,8 @@ namespace ValheimArmory
 
             // Jotunn halfblade
             ItemDefinition Jotun_halfblade = new ItemDefinition();
-            Jotun_halfblade.Name = "Jotun halfblade";
+            Jotun_halfblade.Name = "Jotun Bane";
+            Jotun_halfblade.LegacyName = "Jotun halfblade";
             Jotun_halfblade.Category = ItemCategory.Axes;
             Jotun_halfblade.Prefab = "VAJotunn_single_axe";
             Jotun_halfblade.Icon = "jotunn_halfblade";
@@ -2229,7 +2299,8 @@ namespace ValheimArmory
 
             // Antler Battleaxe
             ItemDefinition Eikthyrs_Greataxe = new ItemDefinition();
-            Eikthyrs_Greataxe.Name = "Eikthyrs Greataxe";
+            Eikthyrs_Greataxe.Name = "Antler Battleaxe";
+            Eikthyrs_Greataxe.LegacyName = "Eikthyrs Greataxe";
             Eikthyrs_Greataxe.Category = ItemCategory.Axes;
             Eikthyrs_Greataxe.Prefab = "VAAntler_greataxe";
             Eikthyrs_Greataxe.Icon = "antler_greataxe";
@@ -2272,7 +2343,8 @@ namespace ValheimArmory
 
             // Blackmetal Battleaxe
             ItemDefinition Blackmetal_Battleaxe = new ItemDefinition();
-            Blackmetal_Battleaxe.Name = "Blackmetal Battleaxe";
+            Blackmetal_Battleaxe.Name = "Herkirs Wrath";
+            Blackmetal_Battleaxe.LegacyName = "Blackmetal Battleaxe";
             Blackmetal_Battleaxe.Category = ItemCategory.Axes;
             Blackmetal_Battleaxe.Prefab = "VAblackmetal_battleaxe";
             Blackmetal_Battleaxe.Icon = "blackmetal_battleaxe";
@@ -2632,7 +2704,8 @@ namespace ValheimArmory
 
             // Gold (Deep North) Dual Axes
             ItemDefinition Gold_Dualaxe = new ItemDefinition();
-            Gold_Dualaxe.Name = "Gold Dualaxes";
+            Gold_Dualaxe.Name = "Nord Dualaxes";
+            Gold_Dualaxe.LegacyName = "Gold Dualaxes";
             Gold_Dualaxe.Category = ItemCategory.Axes;
             Gold_Dualaxe.Prefab = "VAGold_dualaxes";
             Gold_Dualaxe.Icon = "gold_dualaxes";
@@ -2672,7 +2745,8 @@ namespace ValheimArmory
 
             // Frostfire Gold Dual Axes, made from the Gold Dualaxes like the vanilla Frostfire Axe
             ItemDefinition Gold_Dualaxe_Frostfire = new ItemDefinition();
-            Gold_Dualaxe_Frostfire.Name = "Frostfire Gold Dualaxes";
+            Gold_Dualaxe_Frostfire.Name = "Frostfire Dualaxes";
+            Gold_Dualaxe_Frostfire.LegacyName = "Frostfire Gold Dualaxes";
             Gold_Dualaxe_Frostfire.Category = ItemCategory.Axes;
             Gold_Dualaxe_Frostfire.Prefab = "VAGold_dualaxes_frostfire";
             Gold_Dualaxe_Frostfire.Icon = "gold_dualaxes_frostfire";
@@ -2717,7 +2791,8 @@ namespace ValheimArmory
             // Thunderblood Gold Dual Axes, made from the Gold Dualaxes like the vanilla Thunderblood Axe.
             // As in vanilla, their attacks can also chain red lightning and hit harder the more health the wielder is missing (set on the prefab).
             ItemDefinition Gold_Dualaxe_Thunderblood = new ItemDefinition();
-            Gold_Dualaxe_Thunderblood.Name = "Thunderblood Gold Dualaxes";
+            Gold_Dualaxe_Thunderblood.Name = "Thunderblood Dualaxes";
+            Gold_Dualaxe_Thunderblood.LegacyName = "Thunderblood Gold Dualaxes";
             Gold_Dualaxe_Thunderblood.Category = ItemCategory.Axes;
             Gold_Dualaxe_Thunderblood.Prefab = "VAGold_dualaxes_thunderblood";
             Gold_Dualaxe_Thunderblood.Icon = "gold_dualaxes_thunderblood";
@@ -2763,7 +2838,8 @@ namespace ValheimArmory
             Logger.LogInfo("Loading Hammers");
             // Flametal Nature Sledge
             ItemDefinition Flametal_nature_sledge = new ItemDefinition();
-            Flametal_nature_sledge.Name = "Flametal nature sledge";
+            Flametal_nature_sledge.Name = "Earthshaker";
+            Flametal_nature_sledge.LegacyName = "Flametal nature sledge";
             Flametal_nature_sledge.Category = ItemCategory.Hammers;
             Flametal_nature_sledge.Prefab = "VAflametal_sledge_nature";
             Flametal_nature_sledge.Icon = "flametal_sledge_nature";
@@ -2803,7 +2879,8 @@ namespace ValheimArmory
 
             // Flametal Lightning Sledge
             ItemDefinition Flametal_lightning_sledge = new ItemDefinition();
-            Flametal_lightning_sledge.Name = "Flametal lightning sledge";
+            Flametal_lightning_sledge.Name = "Thundermaker";
+            Flametal_lightning_sledge.LegacyName = "Flametal lightning sledge";
             Flametal_lightning_sledge.Category = ItemCategory.Hammers;
             Flametal_lightning_sledge.Prefab = "VAflametal_sledge_lightning";
             Flametal_lightning_sledge.Icon = "flametal_sledge_lightning";
@@ -2843,7 +2920,8 @@ namespace ValheimArmory
 
             // Flametal Blood Sledge
             ItemDefinition Flametal_blood_sledge = new ItemDefinition();
-            Flametal_blood_sledge.Name = "Flametal blood sledge";
+            Flametal_blood_sledge.Name = "Deathblow";
+            Flametal_blood_sledge.LegacyName = "Flametal blood sledge";
             Flametal_blood_sledge.Category = ItemCategory.Hammers;
             Flametal_blood_sledge.Prefab = "VAflametal_sledge_blood";
             Flametal_blood_sledge.Icon = "flametal_sledge_blood";
@@ -2955,7 +3033,8 @@ namespace ValheimArmory
 
             // Blackmetal Sledge
             ItemDefinition Blackmetal_Sledge = new ItemDefinition();
-            Blackmetal_Sledge.Name = "Blackmetal Sledge";
+            Blackmetal_Sledge.Name = "Sky Shatterer";
+            Blackmetal_Sledge.LegacyName = "Blackmetal Sledge";
             Blackmetal_Sledge.Category = ItemCategory.Hammers;
             Blackmetal_Sledge.Prefab = "VAblackmetal_sledge";
             Blackmetal_Sledge.Icon = "blackmetal_hammer";
@@ -2995,7 +3074,8 @@ namespace ValheimArmory
 
             // Elder Sledge
             ItemDefinition Elders_Rock = new ItemDefinition();
-            Elders_Rock.Name = "Elders Rock";
+            Elders_Rock.Name = "Vine Sledge";
+            Elders_Rock.LegacyName = "Elders Rock";
             Elders_Rock.Category = ItemCategory.Hammers;
             Elders_Rock.Prefab = "VAElderHammer";
             Elders_Rock.Icon = "elder_hammer";
@@ -3073,7 +3153,8 @@ namespace ValheimArmory
 
             // Bonemass Warhammer
             ItemDefinition Bonemasses_Rage = new ItemDefinition();
-            Bonemasses_Rage.Name = "Bonemasses Rage";
+            Bonemasses_Rage.Name = "Skull Sledge";
+            Bonemasses_Rage.LegacyName = "Bonemasses Rage";
             Bonemasses_Rage.Category = ItemCategory.Hammers;
             Bonemasses_Rage.Prefab = "VABonemassWarhammer";
             Bonemasses_Rage.Icon = "bonemass_warhammer";
@@ -3190,7 +3271,8 @@ namespace ValheimArmory
 
             // Antler Atgeir
             ItemDefinition Eikthyrs_Atgeir = new ItemDefinition();
-            Eikthyrs_Atgeir.Name = "Eikthyrs Atgeir";
+            Eikthyrs_Atgeir.Name = "Antler Atgeir";
+            Eikthyrs_Atgeir.LegacyName = "Eikthyrs Atgeir";
             Eikthyrs_Atgeir.Category = ItemCategory.Atgeirs;
             Eikthyrs_Atgeir.Prefab = "VAatgeir_antler";
             Eikthyrs_Atgeir.Icon = "antler_atgeir";
@@ -3297,7 +3379,8 @@ namespace ValheimArmory
 
             // Yagluth Atgeir
             ItemDefinition Yagluths_Reach = new ItemDefinition();
-            Yagluths_Reach.Name = "Yagluths Reach";
+            Yagluths_Reach.Name = "Goblin King Atgeir";
+            Yagluths_Reach.LegacyName = "Yagluths Reach";
             Yagluths_Reach.Category = ItemCategory.Atgeirs;
             Yagluths_Reach.Prefab = "VAYagluthAtgeir";
             Yagluths_Reach.Icon = "yagluth_atgeir";
@@ -3479,7 +3562,8 @@ namespace ValheimArmory
             Logger.LogInfo("Loading Shields");
             // Serpentscale Buckler
             ItemDefinition Serpent_Scale_Buckler = new ItemDefinition();
-            Serpent_Scale_Buckler.Name = "Serpent Scale Buckler";
+            Serpent_Scale_Buckler.Name = "Serpent Scaled Shield";
+            Serpent_Scale_Buckler.LegacyName = "Serpent Scale Buckler";
             Serpent_Scale_Buckler.Category = ItemCategory.Shields;
             Serpent_Scale_Buckler.Prefab = "VAserpent_buckler";
             Serpent_Scale_Buckler.Icon = "serpentscale_shield2";
@@ -3513,7 +3597,8 @@ namespace ValheimArmory
 
             // Elder Round Shield
             ItemDefinition Elders_Bulwark = new ItemDefinition();
-            Elders_Bulwark.Name = "Elders Bulwark";
+            Elders_Bulwark.Name = "Vine Shield";
+            Elders_Bulwark.LegacyName = "Elders Bulwark";
             Elders_Bulwark.Category = ItemCategory.Shields;
             Elders_Bulwark.Prefab = "VAElderRoundShield";
             Elders_Bulwark.Icon = "elder_roundshield";
@@ -3549,7 +3634,8 @@ namespace ValheimArmory
 
             // Moder Round Shield
             ItemDefinition Moders_Roundshield = new ItemDefinition();
-            Moders_Roundshield.Name = "Moders Roundshield";
+            Moders_Roundshield.Name = "Dragonfrost Shield";
+            Moders_Roundshield.LegacyName = "Moders Roundshield";
             Moders_Roundshield.Category = ItemCategory.Shields;
             Moders_Roundshield.Prefab = "VAModer_RoundShield";
             Moders_Roundshield.Icon = "moder_roundshield";
@@ -3624,7 +3710,8 @@ namespace ValheimArmory
 
             // Silver Wolf tower shield
             ItemDefinition Silver_Wolf_Towershield = new ItemDefinition();
-            Silver_Wolf_Towershield.Name = "Silver Wolf Towershield";
+            Silver_Wolf_Towershield.Name = "Silver Tower Shield";
+            Silver_Wolf_Towershield.LegacyName = "Silver Wolf Towershield";
             Silver_Wolf_Towershield.Category = ItemCategory.Shields;
             Silver_Wolf_Towershield.Prefab = "VAsilver_tower";
             Silver_Wolf_Towershield.Icon = "silver_tower_shield";
@@ -3654,7 +3741,8 @@ namespace ValheimArmory
 
             // Dverger tower shield
             ItemDefinition dverger_tower_shield = new ItemDefinition();
-            dverger_tower_shield.Name = "Dverger Towershield";
+            dverger_tower_shield.Name = "Blackmarble Tower Shield";
+            dverger_tower_shield.LegacyName = "Dverger Towershield";
             dverger_tower_shield.Category = ItemCategory.Shields;
             dverger_tower_shield.Prefab = "VAdverger_tower";
             dverger_tower_shield.Icon = "dverger_towershield";
@@ -3690,7 +3778,8 @@ namespace ValheimArmory
 
             // GoldKnives (Deep North) 1H Daggers
             ItemDefinition GoldKnives = new ItemDefinition();
-            GoldKnives.Name = "Bloodgold Knives";
+            GoldKnives.Name = "Nord Daggers";
+            GoldKnives.LegacyName = "Bloodgold Knives";
             GoldKnives.Category = ItemCategory.Knives;
             GoldKnives.Prefab = "VAknife_gold";
             GoldKnives.Icon = "gold_dualknives";
@@ -3727,7 +3816,8 @@ namespace ValheimArmory
 
             // Frostfire GoldKnives (Deep North) 1H Daggers, made from the Bloodgold Knives like the vanilla Frostfire Dagger
             ItemDefinition GoldKnivesFrostfire = new ItemDefinition();
-            GoldKnivesFrostfire.Name = "Frostfire Bloodgold Knives";
+            GoldKnivesFrostfire.Name = "Frostfire Daggers";
+            GoldKnivesFrostfire.LegacyName = "Frostfire Bloodgold Knives";
             GoldKnivesFrostfire.Category = ItemCategory.Knives;
             GoldKnivesFrostfire.Prefab = "VAknife_gold_frostfire";
             GoldKnivesFrostfire.Icon = "gold_dualknives_frostfire";
@@ -3769,7 +3859,8 @@ namespace ValheimArmory
             // Thunderblood GoldKnives (Deep North) 1H Daggers, made from the Bloodgold Knives like the vanilla Thunderblood Dagger.
             // As in vanilla, their attacks can also chain red lightning and hit harder the more health the wielder is missing (set on the prefab).
             ItemDefinition GoldKnivesThunderblood = new ItemDefinition();
-            GoldKnivesThunderblood.Name = "Thunderblood Bloodgold Knives";
+            GoldKnivesThunderblood.Name = "Thunderblood Daggers";
+            GoldKnivesThunderblood.LegacyName = "Thunderblood Bloodgold Knives";
             GoldKnivesThunderblood.Category = ItemCategory.Knives;
             GoldKnivesThunderblood.Prefab = "VAknife_gold_thunderblood";
             GoldKnivesThunderblood.Icon = "gold_dualknives_thunderblood";
@@ -3808,7 +3899,8 @@ namespace ValheimArmory
 
             // Blackmetal (mistlands) 1H Daggers
             ItemDefinition Hati_Knife = new ItemDefinition();
-            Hati_Knife.Name = "Hati Knife";
+            Hati_Knife.Name = "Hati";
+            Hati_Knife.LegacyName = "Hati Knife";
             Hati_Knife.Category = ItemCategory.Knives;
             Hati_Knife.Prefab = "VAdagger_blackmetal_mistlands";
             Hati_Knife.Icon = "hatti_knife";
@@ -3913,7 +4005,8 @@ namespace ValheimArmory
 
             // Antler 1H Daggers
             ItemDefinition Eikthyrs_knife = new ItemDefinition();
-            Eikthyrs_knife.Name = "Eikthyrs knife";
+            Eikthyrs_knife.Name = "Antler Knife";
+            Eikthyrs_knife.LegacyName = "Eikthyrs knife";
             Eikthyrs_knife.Category = ItemCategory.Knives;
             Eikthyrs_knife.Prefab = "VAAntler_dagger";
             Eikthyrs_knife.Icon = "antler_dagger";
@@ -3951,7 +4044,8 @@ namespace ValheimArmory
 
             // Copper 2H Daggers
             ItemDefinition Rascals_knives = new ItemDefinition();
-            Rascals_knives.Name = "Rascals knives";
+            Rascals_knives.Name = "Copper Knives";
+            Rascals_knives.LegacyName = "Rascals knives";
             Rascals_knives.Category = ItemCategory.Knives;
             Rascals_knives.Prefab = "VAdagger_copper_2h";
             Rascals_knives.Icon = "copper_knives_2h";
@@ -4023,7 +4117,8 @@ namespace ValheimArmory
 
             // Iron 2H Daggers
             ItemDefinition Rogue_knives = new ItemDefinition();
-            Rogue_knives.Name = "Rogue knives";
+            Rogue_knives.Name = "Iron Knives";
+            Rogue_knives.LegacyName = "Rogue knives";
             Rogue_knives.Category = ItemCategory.Knives;
             Rogue_knives.Prefab = "VAdagger_iron_2h";
             Rogue_knives.Icon = "iron_dagger_2h";
@@ -4058,7 +4153,8 @@ namespace ValheimArmory
 
             // Iron 1H Daggers
             ItemDefinition Iron_knives = new ItemDefinition();
-            Iron_knives.Name = "Iron knives";
+            Iron_knives.Name = "Iron Dagger";
+            Iron_knives.LegacyName = "Iron knives";
             Iron_knives.Category = ItemCategory.Knives;
             Iron_knives.Prefab = "VAdagger_iron";
             Iron_knives.Icon = "iron_dagger";
@@ -4133,7 +4229,8 @@ namespace ValheimArmory
 
             // Moders Daggers 1H
             ItemDefinition Moders_knife = new ItemDefinition();
-            Moders_knife.Name = "Moders knife";
+            Moders_knife.Name = "Dragonfrost Knife";
+            Moders_knife.LegacyName = "Moders knife";
             Moders_knife.Category = ItemCategory.Knives;
             Moders_knife.Prefab = "VAdagger_moder";
             Moders_knife.Icon = "moder_dagger";
@@ -4175,7 +4272,8 @@ namespace ValheimArmory
 
             // Moders Daggers 2H
             ItemDefinition Moders_knife_2h = new ItemDefinition();
-            Moders_knife_2h.Name = "Moders dualknives";
+            Moders_knife_2h.Name = "Dragonfrost knives";
+            Moders_knife_2h.LegacyName = "Moders dualknives";
             Moders_knife_2h.Category = ItemCategory.Knives;
             Moders_knife_2h.Prefab = "VAdagger_moder_2h";
             Moders_knife_2h.Icon = "moder_dagger_2h";
@@ -4216,7 +4314,8 @@ namespace ValheimArmory
 
             // Bonemass Dagger
             ItemDefinition Bonemasses_knife = new ItemDefinition();
-            Bonemasses_knife.Name = "Bonemasses knife";
+            Bonemasses_knife.Name = "Bonerot Knife";
+            Bonemasses_knife.LegacyName = "Bonemasses knife";
             Bonemasses_knife.Category = ItemCategory.Knives;
             Bonemasses_knife.Prefab = "VABonemassDagger";
             Bonemasses_knife.Icon = "bonemass_dagger";
@@ -4256,7 +4355,8 @@ namespace ValheimArmory
 
             // Queens Dagger
             ItemDefinition Queens_knife = new ItemDefinition();
-            Queens_knife.Name = "Queens knife";
+            Queens_knife.Name = "Carapace Knife";
+            Queens_knife.LegacyName = "Queens knife";
             Queens_knife.Category = ItemCategory.Knives;
             Queens_knife.Prefab = "VAdagger_queen";
             Queens_knife.Icon = "dagger_queen";
@@ -4333,7 +4433,8 @@ namespace ValheimArmory
 
             // Meteor primal dagger
             ItemDefinition Flametal_primal_knife = new ItemDefinition();
-            Flametal_primal_knife.Name = "Flametal primal knife";
+            Flametal_primal_knife.Name = "Primal Flametal Knife";
+            Flametal_primal_knife.LegacyName = "Flametal primal knife";
             Flametal_primal_knife.Category = ItemCategory.Knives;
             Flametal_primal_knife.Prefab = "VAdagger_meteor_nature";
             Flametal_primal_knife.Icon = "meteor_dagger_primal";
@@ -4370,7 +4471,8 @@ namespace ValheimArmory
 
             // Meteor lightning dagger
             ItemDefinition Flametal_lightning_knife = new ItemDefinition();
-            Flametal_lightning_knife.Name = "Flametal lightning knife";
+            Flametal_lightning_knife.Name = "Thundering Flametal Knife";
+            Flametal_lightning_knife.LegacyName = "Flametal lightning knife";
             Flametal_lightning_knife.Category = ItemCategory.Knives;
             Flametal_lightning_knife.Prefab = "VAdagger_meteor_lightning";
             Flametal_lightning_knife.Icon = "meteor_dagger_lightning";
@@ -4407,7 +4509,8 @@ namespace ValheimArmory
 
             // Meteor blood dagger
             ItemDefinition Flametal_blood_knife = new ItemDefinition();
-            Flametal_blood_knife.Name = "Flametal blood knife";
+            Flametal_blood_knife.Name = "Blood Flametal Knife";
+            Flametal_blood_knife.LegacyName = "Flametal blood knife";
             Flametal_blood_knife.Category = ItemCategory.Knives;
             Flametal_blood_knife.Prefab = "VAdagger_meteor_blood";
             Flametal_blood_knife.Icon = "meteor_dagger_blood";
@@ -4442,7 +4545,8 @@ namespace ValheimArmory
 
             // Meteor dagger 2h
             ItemDefinition Assassins_knives = new ItemDefinition();
-            Assassins_knives.Name = "Assassins knives";
+            Assassins_knives.Name = "Assassin Knives";
+            Assassins_knives.LegacyName = "Assassins knives";
             Assassins_knives.Category = ItemCategory.Knives;
             Assassins_knives.Prefab = "VAdagger_meteor_2h";
             Assassins_knives.Icon = "2h_meteor_daggers";
@@ -4478,7 +4582,8 @@ namespace ValheimArmory
 
             // Meteor dagger 2h nature
             ItemDefinition Assassins_primal_knives = new ItemDefinition();
-            Assassins_primal_knives.Name = "Assassins primal knives";
+            Assassins_primal_knives.Name = "Assassin Primal Knives";
+            Assassins_primal_knives.LegacyName = "Assassins primal knives";
             Assassins_primal_knives.Category = ItemCategory.Knives;
             Assassins_primal_knives.Prefab = "VAdagger_meteor_2h_nature";
             Assassins_primal_knives.Icon = "meteor_dagger_primal_2h";
@@ -4515,7 +4620,8 @@ namespace ValheimArmory
 
             // Meteor dagger 2h lightning
             ItemDefinition Assassins_lightning_knives = new ItemDefinition();
-            Assassins_lightning_knives.Name = "Assassins lightning knives";
+            Assassins_lightning_knives.Name = "Assassin Thunder Knives";
+            Assassins_lightning_knives.LegacyName = "Assassins lightning knives";
             Assassins_lightning_knives.Category = ItemCategory.Knives;
             Assassins_lightning_knives.Prefab = "VAdagger_meteor_2h_lightning";
             Assassins_lightning_knives.Icon = "meteor_dagger_lightning_2h";
@@ -4552,7 +4658,8 @@ namespace ValheimArmory
 
             // Meteor dagger 2h Blood
             ItemDefinition Assassins_blood_knives = new ItemDefinition();
-            Assassins_blood_knives.Name = "Assassins blood knives";
+            Assassins_blood_knives.Name = "Assassin Blood Knives";
+            Assassins_blood_knives.LegacyName = "Assassins blood knives";
             Assassins_blood_knives.Category = ItemCategory.Knives;
             Assassins_blood_knives.Prefab = "VAdagger_meteor_2h_blood";
             Assassins_blood_knives.Icon = "meteor_dagger_blood_2h";
@@ -4624,7 +4731,8 @@ namespace ValheimArmory
 
             // Moder Spear
             ItemDefinition Moders_Strike = new ItemDefinition();
-            Moders_Strike.Name = "Moders Strike";
+            Moders_Strike.Name = "Dragonfrost Spear";
+            Moders_Strike.LegacyName = "Moders Strike";
             Moders_Strike.Category = ItemCategory.Spears;
             Moders_Strike.Prefab = "VASpearModer";
             Moders_Strike.Icon = "moder_spear";
@@ -4698,7 +4806,8 @@ namespace ValheimArmory
 
             // Fader Spear
             ItemDefinition FaderSpear = new ItemDefinition();
-            FaderSpear.Name = "Fader Spear";
+            FaderSpear.Name = "Dreadfire Spear";
+            FaderSpear.LegacyName = "Fader Spear";
             FaderSpear.Category = ItemCategory.Spears;
             FaderSpear.Prefab = "VASpearFader";
             FaderSpear.Icon = "fader_spear";
@@ -4842,7 +4951,8 @@ namespace ValheimArmory
 
             // Yagluth Fists
             ItemDefinition Goblin_king_knuckles = new ItemDefinition();
-            Goblin_king_knuckles.Name = "Goblin king knuckles";
+            Goblin_king_knuckles.Name = "Goblin Kings Knuckles";
+            Goblin_king_knuckles.LegacyName = "Goblin king knuckles";
             Goblin_king_knuckles.Category = ItemCategory.Fists;
             Goblin_king_knuckles.Prefab = "VAFist_Yagluth";
             Goblin_king_knuckles.Icon = "yagluth_fists";
@@ -4879,6 +4989,183 @@ namespace ValheimArmory
                 }
             };
             Loader.AddDefinition(Goblin_king_knuckles);
+
+            // Dvergr Fists
+            ItemDefinition Dvergr_knuckles = new ItemDefinition();
+            Dvergr_knuckles.Name = "Dvergr Knuckles";
+            Dvergr_knuckles.Category = ItemCategory.Fists;
+            Dvergr_knuckles.Prefab = "VAFist_Dvergr";
+            Dvergr_knuckles.Icon = "dvergr_fists";
+            Dvergr_knuckles.CraftedAt = "blackforge";
+            Dvergr_knuckles.UpgraderResource = "Upgrader5Weapon";
+            Dvergr_knuckles.CraftAmount = 1;
+            Dvergr_knuckles.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
+                { ItemStat.block_armor, new ItemStatConfig{ Default_value = 5, Min =  0, Max =  48 } },
+                { ItemStat.block_armor_per_level, new ItemStatConfig{ Default_value = 1, Min =  0, Max =  50 } },
+                { ItemStat.slash, new ItemStatConfig{ Default_value = 0, Min =  0, Max =  120 } },
+                { ItemStat.slash_per_level, new ItemStatConfig{ Default_value = 0, Min =  0, Max =  50 } },
+                { ItemStat.blunt, new ItemStatConfig{ Default_value = 91, Min =  0, Max =  150 } },
+                { ItemStat.blunt_per_level, new ItemStatConfig{ Default_value = 6, Min =  0, Max =  50 } },
+                { ItemStat.attack_force, new ItemStatConfig{ Default_value = 30, Min =  0, Max =  150 } },
+                { ItemStat.primary_attack_stamina, new ItemStatConfig{ Default_value = 14, Min =  1, Max =  50 } },
+                { ItemStat.secondary_attack_stamina, new ItemStatConfig{ Default_value = 38, Min =  1, Max =  50 } },
+                { ItemStat.durability, new ItemStatConfig{ Default_value = 300, Min =  0, Max =  600 } },
+                { ItemStat.durability_per_level, new ItemStatConfig{ Default_value = 50, Min =  0, Max =  150 } },
+                { ItemStat.primary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.secondary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.block_adrenaline, new ItemStatConfig{ Default_value = 2, Min = 0, Max = 25 } },
+                { ItemStat.parry_adrenaline, new ItemStatConfig{ Default_value = 5, Min = 0, Max = 25 } },
+            };
+            Dvergr_knuckles.Recipe = new RecipeDefinition
+            {
+                RecipeItems = new List<RecipeIngredient> {
+                    new RecipeIngredient { Prefab = "BlackMetal", Amount = 10, UpgradeCost = 5 },
+                    new RecipeIngredient { Prefab = "Iron", Amount = 6, UpgradeCost = 3 },
+                    new RecipeIngredient { Prefab = "JuteBlue", Amount = 4, UpgradeCost = 2 },
+                    new RecipeIngredient { Prefab = "Eitr", Amount = 6, UpgradeCost = 3 },
+                }
+            };
+            Loader.AddDefinition(Dvergr_knuckles);
+
+            // Flametal Fists
+            ItemDefinition Flametal_fists = new ItemDefinition();
+            Flametal_fists.Name = "Colossus Fists";
+            Flametal_fists.Category = ItemCategory.Fists;
+            Flametal_fists.Prefab = "VAFist_Flametal";
+            Flametal_fists.Icon = "flametal_fists";
+            Flametal_fists.CraftedAt = "blackforge";
+            Flametal_fists.UpgraderResource = "Upgrader6Weapon";
+            Flametal_fists.CraftAmount = 1;
+            Flametal_fists.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
+                { ItemStat.block_armor, new ItemStatConfig{ Default_value = 5, Min =  0, Max =  48 } },
+                { ItemStat.block_armor_per_level, new ItemStatConfig{ Default_value = 1, Min =  0, Max =  50 } },
+                { ItemStat.blunt, new ItemStatConfig{ Default_value = 103, Min =  0, Max =  150 } },
+                { ItemStat.blunt_per_level, new ItemStatConfig{ Default_value = 6, Min =  0, Max =  50 } },
+                { ItemStat.attack_force, new ItemStatConfig{ Default_value = 35, Min =  0, Max =  150 } },
+                { ItemStat.primary_attack_stamina, new ItemStatConfig{ Default_value = 15, Min =  1, Max =  50 } },
+                { ItemStat.secondary_attack_stamina, new ItemStatConfig{ Default_value = 40, Min =  1, Max =  50 } },
+                { ItemStat.durability, new ItemStatConfig{ Default_value = 300, Min =  0, Max =  600 } },
+                { ItemStat.durability_per_level, new ItemStatConfig{ Default_value = 50, Min =  0, Max =  150 } },
+                { ItemStat.primary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.secondary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.block_adrenaline, new ItemStatConfig{ Default_value = 2, Min = 0, Max = 25 } },
+                { ItemStat.parry_adrenaline, new ItemStatConfig{ Default_value = 5, Min = 0, Max = 25 } },
+            };
+            Flametal_fists.Recipe = new RecipeDefinition
+            {
+                RecipeItems = new List<RecipeIngredient> {
+                    new RecipeIngredient { Prefab = "FlametalNew", Amount = 14, UpgradeCost = 6 },
+                    new RecipeIngredient { Prefab = "BlackMetal", Amount = 4, UpgradeCost = 2 },
+                    new RecipeIngredient { Prefab = "MorgenSinew", Amount = 4, UpgradeCost = 2 },
+                }
+            };
+            Loader.AddDefinition(Flametal_fists);
+
+            // Flametal Primal Fists
+            ItemDefinition Flametal_primal_fists = new ItemDefinition();
+            Flametal_primal_fists.Name = "Primal Rams";
+            Flametal_primal_fists.Category = ItemCategory.Fists;
+            Flametal_primal_fists.Prefab = "VAFist_Flametal_nature";
+            Flametal_primal_fists.Icon = "flametal_fists_nature";
+            Flametal_primal_fists.CraftedAt = "blackforge";
+            Flametal_primal_fists.UpgraderResource = "Upgrader6Weapon";
+            Flametal_primal_fists.CraftAmount = 1;
+            Flametal_primal_fists.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
+                { ItemStat.block_armor, new ItemStatConfig{ Default_value = 5, Min =  0, Max =  48 } },
+                { ItemStat.block_armor_per_level, new ItemStatConfig{ Default_value = 1, Min =  0, Max =  50 } },
+                { ItemStat.blunt, new ItemStatConfig{ Default_value = 103, Min =  0, Max =  150 } },
+                { ItemStat.blunt_per_level, new ItemStatConfig{ Default_value = 6, Min =  0, Max =  50 } },
+                { ItemStat.poison, new ItemStatConfig{ Default_value = 14, Min =  0, Max =  99 } },
+                { ItemStat.poison_per_level, new ItemStatConfig{ Default_value = 2, Min =  0, Max =  50 } },
+                { ItemStat.attack_force, new ItemStatConfig{ Default_value = 35, Min =  0, Max =  150 } },
+                { ItemStat.primary_attack_stamina, new ItemStatConfig{ Default_value = 15, Min =  1, Max =  50 } },
+                { ItemStat.secondary_attack_stamina, new ItemStatConfig{ Default_value = 40, Min =  1, Max =  50 } },
+                { ItemStat.durability, new ItemStatConfig{ Default_value = 300, Min =  0, Max =  600 } },
+                { ItemStat.durability_per_level, new ItemStatConfig{ Default_value = 50, Min =  0, Max =  150 } },
+                { ItemStat.primary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.secondary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.block_adrenaline, new ItemStatConfig{ Default_value = 2, Min = 0, Max = 25 } },
+                { ItemStat.parry_adrenaline, new ItemStatConfig{ Default_value = 5, Min = 0, Max = 25 } },
+            };
+            Flametal_primal_fists.Recipe = new RecipeDefinition
+            {
+                RecipeItems = new List<RecipeIngredient> {
+                    new RecipeIngredient { Prefab = "VAFist_Flametal", Amount = 1, UpgradeCost = 0 },
+                    new RecipeIngredient { Prefab = "FlametalNew", Amount = 8, UpgradeCost = 8 },
+                    new RecipeIngredient { Prefab = "GemstoneGreen", Amount = 1, UpgradeCost = 1 },
+                }
+            };
+            Loader.AddDefinition(Flametal_primal_fists);
+
+            // Flametal Lightning Fists
+            ItemDefinition Flametal_lightning_fists = new ItemDefinition();
+            Flametal_lightning_fists.Name = "Thunder Spikes";
+            Flametal_lightning_fists.Category = ItemCategory.Fists;
+            Flametal_lightning_fists.Prefab = "VAFist_Flametal_lightning";
+            Flametal_lightning_fists.Icon = "flametal_fists_lightning";
+            Flametal_lightning_fists.CraftedAt = "blackforge";
+            Flametal_lightning_fists.UpgraderResource = "Upgrader6Weapon";
+            Flametal_lightning_fists.CraftAmount = 1;
+            Flametal_lightning_fists.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
+                { ItemStat.block_armor, new ItemStatConfig{ Default_value = 5, Min =  0, Max =  48 } },
+                { ItemStat.block_armor_per_level, new ItemStatConfig{ Default_value = 1, Min =  0, Max =  50 } },
+                { ItemStat.pierce, new ItemStatConfig{ Default_value = 103, Min =  0, Max =  150 } },
+                { ItemStat.pierce_per_level, new ItemStatConfig{ Default_value = 6, Min =  0, Max =  50 } },
+                { ItemStat.lightning, new ItemStatConfig{ Default_value = 14, Min =  0, Max =  99 } },
+                { ItemStat.lightning_per_level, new ItemStatConfig{ Default_value = 2, Min =  0, Max =  50 } },
+                { ItemStat.attack_force, new ItemStatConfig{ Default_value = 20, Min =  0, Max =  150 } },
+                { ItemStat.primary_attack_stamina, new ItemStatConfig{ Default_value = 15, Min =  1, Max =  50 } },
+                { ItemStat.secondary_attack_stamina, new ItemStatConfig{ Default_value = 40, Min =  1, Max =  50 } },
+                { ItemStat.durability, new ItemStatConfig{ Default_value = 300, Min =  0, Max =  600 } },
+                { ItemStat.durability_per_level, new ItemStatConfig{ Default_value = 50, Min =  0, Max =  150 } },
+                { ItemStat.primary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.secondary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.block_adrenaline, new ItemStatConfig{ Default_value = 2, Min = 0, Max = 25 } },
+                { ItemStat.parry_adrenaline, new ItemStatConfig{ Default_value = 5, Min = 0, Max = 25 } },
+            };
+            Flametal_lightning_fists.Recipe = new RecipeDefinition
+            {
+                RecipeItems = new List<RecipeIngredient> {
+                    new RecipeIngredient { Prefab = "VAFist_Flametal", Amount = 1, UpgradeCost = 0 },
+                    new RecipeIngredient { Prefab = "FlametalNew", Amount = 8, UpgradeCost = 8 },
+                    new RecipeIngredient { Prefab = "GemstoneBlue", Amount = 1, UpgradeCost = 1 },
+                }
+            };
+            Loader.AddDefinition(Flametal_lightning_fists);
+
+            // Flametal Blood Fists
+            ItemDefinition Flametal_blood_fists = new ItemDefinition();
+            Flametal_blood_fists.Name = "Blood Talons";
+            Flametal_blood_fists.Category = ItemCategory.Fists;
+            Flametal_blood_fists.Prefab = "VAFist_Flametal_blood";
+            Flametal_blood_fists.Icon = "flametal_fists_blood";
+            Flametal_blood_fists.CraftedAt = "blackforge";
+            Flametal_blood_fists.UpgraderResource = "Upgrader6Weapon";
+            Flametal_blood_fists.CraftAmount = 1;
+            Flametal_blood_fists.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
+                { ItemStat.block_armor, new ItemStatConfig{ Default_value = 5, Min =  0, Max =  48 } },
+                { ItemStat.block_armor_per_level, new ItemStatConfig{ Default_value = 1, Min =  0, Max =  50 } },
+                { ItemStat.slash, new ItemStatConfig{ Default_value = 103, Min =  0, Max =  150 } },
+                { ItemStat.slash_per_level, new ItemStatConfig{ Default_value = 6, Min =  0, Max =  50 } },
+                { ItemStat.attack_force, new ItemStatConfig{ Default_value = 20, Min =  0, Max =  150 } },
+                { ItemStat.primary_attack_stamina, new ItemStatConfig{ Default_value = 15, Min =  1, Max =  50 } },
+                { ItemStat.secondary_attack_stamina, new ItemStatConfig{ Default_value = 40, Min =  1, Max =  50 } },
+                { ItemStat.durability, new ItemStatConfig{ Default_value = 300, Min =  0, Max =  600 } },
+                { ItemStat.durability_per_level, new ItemStatConfig{ Default_value = 50, Min =  0, Max =  150 } },
+                { ItemStat.primary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.secondary_attack_adrenaline, new ItemStatConfig{ Default_value = 1, Min = 0, Max = 25 } },
+                { ItemStat.block_adrenaline, new ItemStatConfig{ Default_value = 2, Min = 0, Max = 25 } },
+                { ItemStat.parry_adrenaline, new ItemStatConfig{ Default_value = 5, Min = 0, Max = 25 } },
+            };
+            Flametal_blood_fists.Recipe = new RecipeDefinition
+            {
+                RecipeItems = new List<RecipeIngredient> {
+                    new RecipeIngredient { Prefab = "VAFist_Flametal", Amount = 1, UpgradeCost = 0 },
+                    new RecipeIngredient { Prefab = "FlametalNew", Amount = 8, UpgradeCost = 8 },
+                    new RecipeIngredient { Prefab = "GemstoneRed", Amount = 1, UpgradeCost = 1 },
+                }
+            };
+            Loader.AddDefinition(Flametal_blood_fists);
         }
 
         private void LoadMaces()
@@ -4886,7 +5173,8 @@ namespace ValheimArmory
             Logger.LogInfo("Loading Maces");
             // Elders Mace
             ItemDefinition Elders_Fist = new ItemDefinition();
-            Elders_Fist.Name = "Elders Fist";
+            Elders_Fist.Name = "Vine Mace";
+            Elders_Fist.LegacyName = "Elders Fist";
             Elders_Fist.Category = ItemCategory.Maces;
             Elders_Fist.Prefab = "VAElder_mace";
             Elders_Fist.Icon = "elder_mace";
@@ -5226,7 +5514,8 @@ namespace ValheimArmory
             
             // Bone Blood Pickaxe
             ItemDefinition bonepick = new ItemDefinition();
-            bonepick.Name = "Bone Blood Pickaxe";
+            bonepick.Name = "Blood Bone Battlepick";
+            bonepick.LegacyName = "Bone Blood Pickaxe";
             bonepick.Category = ItemCategory.Pickaxes;
             bonepick.Prefab = "VABlood_Bones_pickaxe";
             bonepick.Icon = "blood_bone_pickaxe";

@@ -106,13 +106,11 @@ namespace ValheimArmory.Common {
                     Logger.LogError($"Item definition '{itemdef.Name}' has no recipe items; it will be registered without a crafting recipe.");
                     itemdef.Recipe.RecipeItems = new List<RecipeIngredient>();
                 }
-                // Build a compacted display name for reference, this primarily just needs spaces removed.
-                itemdef.DisplayName = string.Join("", itemdef.Name.Split(default(string[]), StringSplitOptions.RemoveEmptyEntries));
-                // Skip over all loading of items that are disabled.
-                // Blow up if adding a non-unique data control
+                itemdef.DisplayName = ConfigKeyName(itemdef.Name);
+                // Throws on a duplicate name: two items would share one config section.
                 AddedItems.Add(itemdef.DisplayName, itemdef.Prefab);
                 definitionsByPrefab[itemdef.Prefab] = itemdef;
-                // if (!itemdef.enabled) { continue; }
+                MoveLegacySettings(itemdef);
                 itemdef.CraftableCfg = ValConfig.BindServerConfig($"{itemdef.Category} - {itemdef.Name}", $"{itemdef.DisplayName}-craftable", itemdef.Craftable, $"Enable/Disable the crafting recipe for {itemdef.Name}.");
                 itemdef.StationLVLCfg = ValConfig.BindServerConfig($"{itemdef.Category} - {itemdef.Name}", $"{itemdef.DisplayName}-stationRequiredLevel", itemdef.ReqStationlevel, $"Sets the required minimum crafting station level to craft {itemdef.Name}", true, 1, 4);
                 // Arrows and bolts have no durability, so there is nothing to repair
@@ -154,6 +152,20 @@ namespace ValheimArmory.Common {
                 ItemConfigDrawer.Attach(itemdef);
             }
             return true;
+        }
+
+        // Config keys start with the item's name, spaces removed.
+        private static string ConfigKeyName(string name) {
+            return string.Join("", name.Split(default(string[]), StringSplitOptions.RemoveEmptyEntries));
+        }
+
+        // Must run before the item's settings are bound.
+        private static void MoveLegacySettings(ItemDefinition itemdef) {
+            if (string.IsNullOrEmpty(itemdef.LegacyName)) { return; }
+            string oldSection = $"{itemdef.Category} - {itemdef.LegacyName}";
+            string newSection = $"{itemdef.Category} - {itemdef.Name}";
+            int moved = ValConfig.RenameUnboundSettings(oldSection, $"{ConfigKeyName(itemdef.LegacyName)}-", newSection, $"{itemdef.DisplayName}-");
+            if (moved > 0) { Logger.LogInfo($"Moved {moved} settings from [{oldSection}] to [{newSection}]."); }
         }
 
         // TODO: Change batch onchange actions to pass to a queue and execute queue from a couroutine.

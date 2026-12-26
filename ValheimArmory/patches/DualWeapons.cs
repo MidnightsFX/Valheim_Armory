@@ -223,6 +223,7 @@ namespace ValheimArmory.patches
 
             ItemDefinition dual = new ItemDefinition {
                 Name = $"Dual {EnglishName(weapon)}",
+                LegacyName = weapon.Definition?.LegacyName != null ? $"Dual {weapon.Definition.LegacyName}" : null,
                 Category = weapon.Kind.Category,
                 Prefab = dualPrefab,
                 CraftAmount = 1,

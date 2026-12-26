@@ -1,6 +1,9 @@
 ﻿using BepInEx.Configuration;
+using HarmonyLib;
 using System;
+using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using ValheimArmory.common;
 using ValheimArmory.Common;
 using ValheimArmory.patches;
@@ -93,6 +96,25 @@ namespace ValheimArmory
         internal static void OnChangeDebounced<T>(ConfigEntry<T> entry, EventHandler handler)
         {
             entry.SettingChanged += (sender, args) => ConfigChangeDebouncer.Schedule(handler, () => handler(sender, args));
+        }
+
+        // Renames settings read from the file that nothing has bound yet, so a setting that moves to a new section or
+        // key keeps its value. BepInEx holds such values as orphaned entries (not public) and Bind takes its value from
+        // there, so this has to run before the new name is bound; the old name is gone from the next save. A value
+        // already saved under the new name is kept. Returns how many values were moved.
+        internal static int RenameUnboundSettings(string oldSection, string oldKeyPrefix, string newSection, string newKeyPrefix)
+        {
+            Dictionary<ConfigDefinition, string> orphaned = (Dictionary<ConfigDefinition, string>)AccessTools.Property(typeof(ConfigFile), "OrphanedEntries").GetValue(cfg, null);
+            int moved = 0;
+            foreach (ConfigDefinition old in orphaned.Keys.Where(def => def.Section == oldSection && def.Key.StartsWith(oldKeyPrefix, StringComparison.Ordinal)).ToList()) {
+                ConfigDefinition renamed = new ConfigDefinition(newSection, newKeyPrefix + old.Key.Substring(oldKeyPrefix.Length));
+                if (orphaned.ContainsKey(renamed) == false) {
+                    orphaned.Add(renamed, orphaned[old]);
+                    moved++;
+                }
+                orphaned.Remove(old);
+            }
+            return moved;
         }
 
         // Create Configuration and load it.

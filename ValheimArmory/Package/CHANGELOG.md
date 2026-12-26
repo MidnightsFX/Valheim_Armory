@@ -1,3 +1,15 @@
+**1.39.0**
+ ---
+ ```
+- Item settings are now named after the items as they appear in game, existing settings carry over to the new names.
+- Added the Antler Greatsword
+- Added the Dvergr Knuckles, fist weapons for the Mistlands
+- Added the Colossus Fists for the Ashlands, along with their gem variants
+- Fixes the Flametal Blood Axe's second attack and upgraded Blackmarble Maces hitting harder than intended.
+- Adds initial support for Valheim Armory Evolution
+    - More to come in future updates
+ ```
+
 **1.38.1**
  ---
  ```

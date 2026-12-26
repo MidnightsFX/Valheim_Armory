@@ -80,8 +80,14 @@ namespace ValheimArmory.Common {
         Magics
     }
     class ItemDefinition {
-        // Metadata
+        // The item's English name in game. Its config section and keys are named after it, so renaming an item moves
+        // its settings: give it a LegacyName so admins keep theirs.
         public string Name {
+            get; set;
+        }
+        // The name this item's settings were saved under before a rename. They are moved to the current name on load.
+        // Never another item's current name (letter case counts), or the two items' settings get mixed up.
+        public string LegacyName {
             get; set;
         }
         public string DisplayName {

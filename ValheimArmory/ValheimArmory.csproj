@@ -49,11 +49,13 @@
 
   <ItemGroup>
     <None Remove="AssetsEmbedded\vabundle" />
+    <None Remove="AssetsEmbedded\vaeparts" />
     <None Remove="localizations\*.json" />
   </ItemGroup>
 
   <ItemGroup>
     <EmbeddedResource Include="AssetsEmbedded\vabundle" />
+    <EmbeddedResource Include="AssetsEmbedded\vaeparts" />
     <EmbeddedResource Include="localizations\*.json" />
   </ItemGroup>
 
@@ -121,6 +123,8 @@
     <Message Text="Copy asset bundle from $(UNITY_BUNDLES) to AssetsEmbedded" Importance="high" />
     <Copy Condition="Exists('$(UNITY_BUNDLES)/vabundle')" SourceFiles="$(UNITY_BUNDLES)/vabundle" DestinationFolder="$(ProjectDir)AssetsEmbedded" SkipUnchangedFiles="true" />
     <Warning Condition="!Exists('$(UNITY_BUNDLES)/vabundle')" Text="No asset bundle at $(UNITY_BUNDLES)/vabundle - building against the existing AssetsEmbedded/vabundle" />
+    <Copy Condition="Exists('$(UNITY_BUNDLES)/vaeparts')" SourceFiles="$(UNITY_BUNDLES)/vaeparts" DestinationFolder="$(ProjectDir)AssetsEmbedded" SkipUnchangedFiles="true" />
+    <Warning Condition="!Exists('$(UNITY_BUNDLES)/vaeparts')" Text="No asset bundle at $(UNITY_BUNDLES)/vaeparts - building against the existing AssetsEmbedded/vaeparts" />
   </Target>
 
   <PropertyGroup>

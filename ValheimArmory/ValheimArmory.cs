@@ -22,12 +22,14 @@ namespace ValheimArmory
 {
     [BepInPlugin(PluginGUID, PluginName, PluginVersion)]
     [BepInDependency(Jotunn.Main.ModGuid)]
+    // Loads first when it is installed, so that this mod can add weapon parts to its forge.
+    [BepInDependency(ValheimArmoryEvolution.API.PluginGUID, BepInDependency.DependencyFlags.SoftDependency)]
     [NetworkCompatibility(CompatibilityLevel.ClientMustHaveMod, VersionStrictness.Minor)]
     internal class ValheimArmory : BaseUnityPlugin
     {
         public const string PluginGUID = "MidnightsFX.ValheimArmory";
         public const string PluginName = "ValheimArmory";
-        public const string PluginVersion = "1.38.1";
+        public const string PluginVersion = "1.39.0";
 
         internal static AssetBundle EmbeddedResourceBundle;
         CustomLocalization Localization;
@@ -46,6 +48,7 @@ namespace ValheimArmory
             // new ValheimArmoryPieces(EmbeddedResourceBundle); // not used right now
             new ValheimArmoryItems();
             // UnloadAssets();
+            EvolutionParts.Add();
 
             // extra Modifying Weapon configurations
             PrefabManager.OnVanillaPrefabsAvailable += WeaponModifier.SetupEffects;
