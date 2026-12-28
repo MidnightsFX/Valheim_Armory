@@ -45,6 +45,7 @@ namespace ValheimArmory
             Black_Metal_Arrow.Prefab = "VAArrowGreenMetal";
             Black_Metal_Arrow.Icon = "arrow_greenmetal";
             Black_Metal_Arrow.CraftedAt = "forge";
+            Black_Metal_Arrow.ReqStationlevel = 3;
             Black_Metal_Arrow.CraftAmount = 20;
             Black_Metal_Arrow.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
                 { ItemStat.blunt, new ItemStatConfig{ Default_value = 52, Min =  0, Max =  200 } },
@@ -68,6 +69,7 @@ namespace ValheimArmory
             Bone_Arrow.Prefab = "VAArrowBone";
             Bone_Arrow.Icon = "bone_arrow";
             Bone_Arrow.CraftedAt = "piece_workbench";
+            Bone_Arrow.ReqStationlevel = 3;
             Bone_Arrow.CraftAmount = 20;
             Bone_Arrow.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
                 { ItemStat.pierce, new ItemStatConfig{ Default_value = 32, Min =  0, Max =  200 } },
@@ -89,6 +91,7 @@ namespace ValheimArmory
             Surtling_Fire_Arrow.Prefab = "VAarrow_surtling_fire";
             Surtling_Fire_Arrow.Icon = "surtlingcore_arrow";
             Surtling_Fire_Arrow.CraftedAt = "piece_workbench";
+            Surtling_Fire_Arrow.ReqStationlevel = 3;
             Surtling_Fire_Arrow.CraftAmount = 20;
             Surtling_Fire_Arrow.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
                 { ItemStat.fire, new ItemStatConfig{ Default_value = 52, Min =  0, Max =  200 } },
@@ -177,6 +180,7 @@ namespace ValheimArmory
             Corewood_Bolt.Prefab = "VABoltCoreWood";
             Corewood_Bolt.Icon = "bolt_corewood";
             Corewood_Bolt.CraftedAt = "piece_workbench";
+            Corewood_Bolt.ReqStationlevel = 3;
             Corewood_Bolt.CraftAmount = 20;
             Corewood_Bolt.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
                 { ItemStat.pierce, new ItemStatConfig{ Default_value = 37, Min =  0, Max =  200 } },
@@ -220,6 +224,7 @@ namespace ValheimArmory
             Poison_Bolt.Prefab = "VAbolt_poison";
             Poison_Bolt.Icon = "poison_bolt";
             Poison_Bolt.CraftedAt = "forge";
+            Poison_Bolt.ReqStationlevel = 2;
             Poison_Bolt.CraftAmount = 20;
             Poison_Bolt.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
                 { ItemStat.poison, new ItemStatConfig{ Default_value = 52, Min =  0, Max =  200 } },
@@ -244,6 +249,7 @@ namespace ValheimArmory
             Obsidian_Bolt.Prefab = "VAObsidianBolt";
             Obsidian_Bolt.Icon = "obsidian_bolt";
             Obsidian_Bolt.CraftedAt = "piece_workbench";
+            Obsidian_Bolt.ReqStationlevel = 3;
             Obsidian_Bolt.CraftAmount = 20;
             Obsidian_Bolt.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
                 { ItemStat.pierce, new ItemStatConfig{ Default_value = 52, Min =  0, Max =  200 } },
@@ -267,6 +273,7 @@ namespace ValheimArmory
             Frost_Bolt.Prefab = "VAbolt_frost";
             Frost_Bolt.Icon = "ice_bolt";
             Frost_Bolt.CraftedAt = "forge";
+            Frost_Bolt.ReqStationlevel = 3;
             Frost_Bolt.CraftAmount = 20;
             Frost_Bolt.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
                 { ItemStat.frost, new ItemStatConfig{ Default_value = 52, Min =  0, Max =  200 } },
@@ -293,6 +300,7 @@ namespace ValheimArmory
             Surtling_Core_Bolt.Prefab = "VASurtlingBolt";
             Surtling_Core_Bolt.Icon = "surtling_bolt";
             Surtling_Core_Bolt.CraftedAt = "forge";
+            Surtling_Core_Bolt.ReqStationlevel = 2;
             Surtling_Core_Bolt.CraftAmount = 20;
             Surtling_Core_Bolt.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
                 { ItemStat.fire, new ItemStatConfig{ Default_value = 52, Min =  0, Max =  200 } },
@@ -317,6 +325,7 @@ namespace ValheimArmory
             Needle_Bolt.Prefab = "VABoltNeedle";
             Needle_Bolt.Icon = "needle_bolt";
             Needle_Bolt.CraftedAt = "piece_workbench";
+            Needle_Bolt.ReqStationlevel = 4;
             Needle_Bolt.CraftAmount = 20;
             Needle_Bolt.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
                 { ItemStat.pierce, new ItemStatConfig{ Default_value = 56, Min =  0, Max =  200 } },
@@ -338,6 +347,7 @@ namespace ValheimArmory
             Fire_Bolt.Prefab = "VAFireBolt";
             Fire_Bolt.Icon = "surtling_bolt";
             Fire_Bolt.CraftedAt = "piece_workbench";
+            Fire_Bolt.ReqStationlevel = 4;
             Fire_Bolt.CraftAmount = 20;
             Fire_Bolt.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
                 { ItemStat.pierce, new ItemStatConfig{ Default_value = 22, Min =  0, Max =  200 } },
@@ -442,6 +452,7 @@ namespace ValheimArmory
             Blood_Bone_Bow.Prefab = "VABlood_bone_bow";
             Blood_Bone_Bow.Icon = "bone_bow";
             Blood_Bone_Bow.CraftedAt = "forge";
+            Blood_Bone_Bow.ReqStationlevel = 3;
             Blood_Bone_Bow.UpgraderResource = "Upgrader3Weapon";
             Blood_Bone_Bow.CraftAmount = 1;
             Blood_Bone_Bow.HybridSkills = new List<Skills.SkillType> { Skills.SkillType.BloodMagic };
@@ -484,6 +495,7 @@ namespace ValheimArmory
             Bronze_Arbelist.Prefab = "VAArbalistBronze";
             Bronze_Arbelist.Icon = "bronze_crossbow_upright";
             Bronze_Arbelist.CraftedAt = "forge";
+            Bronze_Arbelist.ReqStationlevel = 4;
             Bronze_Arbelist.UpgraderResource = "Upgrader3Weapon";
             Bronze_Arbelist.CraftAmount = 1;
             Bronze_Arbelist.Craftable = false;
@@ -625,6 +637,7 @@ namespace ValheimArmory
             Eikthyrs_Bow.Prefab = "VAAntler_Bow";
             Eikthyrs_Bow.Icon = "antler_bow";
             Eikthyrs_Bow.CraftedAt = "piece_workbench";
+            Eikthyrs_Bow.ReqStationlevel = 2;
             Eikthyrs_Bow.UpgraderResource = "Upgrader1Weapon";
             Eikthyrs_Bow.CraftAmount = 1;
             Eikthyrs_Bow.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -731,6 +744,7 @@ namespace ValheimArmory
             Elders_Reach.Prefab = "VACrossbowElder";
             Elders_Reach.Icon = "elder_crossbow";
             Elders_Reach.CraftedAt = "forge";
+            Elders_Reach.ReqStationlevel = 2;
             Elders_Reach.UpgraderResource = "Upgrader2Weapon";
             Elders_Reach.CraftAmount = 1;
             Elders_Reach.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -768,6 +782,7 @@ namespace ValheimArmory
             Moder_Crossbow.Prefab = "VACrossbowModer";
             Moder_Crossbow.Icon = "moder_crossbow";
             Moder_Crossbow.CraftedAt = "forge";
+            Moder_Crossbow.ReqStationlevel = 4;
             Moder_Crossbow.UpgraderResource = "Upgrader4Weapon";
             Moder_Crossbow.CraftAmount = 1;
             Moder_Crossbow.Craftable = false;
@@ -843,6 +858,7 @@ namespace ValheimArmory
             Queens_Greatbow.Prefab = "VAQueen_bow";
             Queens_Greatbow.Icon = "queen_bow";
             Queens_Greatbow.CraftedAt = "blackforge";
+            Queens_Greatbow.ReqStationlevel = 2;
             Queens_Greatbow.UpgraderResource = "Upgrader6Weapon";
             Queens_Greatbow.CraftAmount = 1;
             Queens_Greatbow.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -967,6 +983,7 @@ namespace ValheimArmory
             Blackmetal_Greatsword.Prefab = "VABlackmetal_greatsword";
             Blackmetal_Greatsword.Icon = "blackmetal_greatsword";
             Blackmetal_Greatsword.CraftedAt = "forge";
+            Blackmetal_Greatsword.ReqStationlevel = 4;
             Blackmetal_Greatsword.UpgraderResource = "Upgrader4Weapon";
             Blackmetal_Greatsword.CraftAmount = 1;
             Blackmetal_Greatsword.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1000,6 +1017,7 @@ namespace ValheimArmory
             Abyssal_Sword.Prefab = "VASwordChitin";
             Abyssal_Sword.Icon = "chitin_sword";
             Abyssal_Sword.CraftedAt = "piece_workbench";
+            Abyssal_Sword.ReqStationlevel = 2;
             Abyssal_Sword.UpgraderResource = "Upgrader3Weapon";
             Abyssal_Sword.CraftAmount = 1;
             Abyssal_Sword.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1116,6 +1134,7 @@ namespace ValheimArmory
             Elders_Balance.Prefab = "VAVine_Sword";
             Elders_Balance.Icon = "vine_sword";
             Elders_Balance.CraftedAt = "forge";
+            Elders_Balance.ReqStationlevel = 2;
             Elders_Balance.UpgraderResource = "Upgrader2Weapon";
             Elders_Balance.CraftAmount = 1;
             Elders_Balance.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1155,6 +1174,7 @@ namespace ValheimArmory
             Moders_Grasp.Prefab = "VASwordModer";
             Moders_Grasp.Icon = "moder_sword";
             Moders_Grasp.CraftedAt = "forge";
+            Moders_Grasp.ReqStationlevel = 4;
             Moders_Grasp.UpgraderResource = "Upgrader4Weapon";
             Moders_Grasp.CraftAmount = 1;
             Moders_Grasp.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1197,6 +1217,7 @@ namespace ValheimArmory
             Moders_Greatsword.Prefab = "VAModer_greatsword";
             Moders_Greatsword.Icon = "moder_greatsword";
             Moders_Greatsword.CraftedAt = "forge";
+            Moders_Greatsword.ReqStationlevel = 4;
             Moders_Greatsword.UpgraderResource = "Upgrader4Weapon";
             Moders_Greatsword.CraftAmount = 1;
             Moders_Greatsword.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1272,6 +1293,7 @@ namespace ValheimArmory
             Iron_Greatsword.Prefab = "VAiron_greatsword";
             Iron_Greatsword.Icon = "iron_greatsword_reforged";
             Iron_Greatsword.CraftedAt = "forge";
+            Iron_Greatsword.ReqStationlevel = 2;
             Iron_Greatsword.UpgraderResource = "Upgrader2Weapon";
             Iron_Greatsword.CraftAmount = 1;
             Iron_Greatsword.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1307,6 +1329,7 @@ namespace ValheimArmory
             Silver_Greatsword.Prefab = "VAsilver_greatsword";
             Silver_Greatsword.Icon = "silver_greatsword_reforged";
             Silver_Greatsword.CraftedAt = "forge";
+            Silver_Greatsword.ReqStationlevel = 3;
             Silver_Greatsword.UpgraderResource = "Upgrader3Weapon";
             Silver_Greatsword.CraftAmount = 1;
             Silver_Greatsword.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1385,6 +1408,7 @@ namespace ValheimArmory
             Bonemasses_Greatsword.Prefab = "VABonemassGreatsword";
             Bonemasses_Greatsword.Icon = "bonemass_greatsword";
             Bonemasses_Greatsword.CraftedAt = "forge";
+            Bonemasses_Greatsword.ReqStationlevel = 3;
             Bonemasses_Greatsword.UpgraderResource = "Upgrader3Weapon";
             Bonemasses_Greatsword.CraftAmount = 1;
             Bonemasses_Greatsword.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1425,6 +1449,7 @@ namespace ValheimArmory
             Yagluths_Greatsword.Prefab = "VAYagluth_greatsword";
             Yagluths_Greatsword.Icon = "yagluth_greatsword";
             Yagluths_Greatsword.CraftedAt = "forge";
+            Yagluths_Greatsword.ReqStationlevel = 4;
             Yagluths_Greatsword.UpgraderResource = "Upgrader5Weapon";
             Yagluths_Greatsword.CraftAmount = 1;
             Yagluths_Greatsword.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1533,6 +1558,7 @@ namespace ValheimArmory
             Queen_Greatsword.Prefab = "VAQueen_greatsword";
             Queen_Greatsword.Icon = "queen_greatsword";
             Queen_Greatsword.CraftedAt = "blackforge";
+            Queen_Greatsword.ReqStationlevel = 2;
             Queen_Greatsword.UpgraderResource = "Upgrader6Weapon";
             Queen_Greatsword.CraftAmount = 1;
             Queen_Greatsword.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1574,6 +1600,7 @@ namespace ValheimArmory
             Queen_Sword.Prefab = "VASwordQueen";
             Queen_Sword.Icon = "queen_sword";
             Queen_Sword.CraftedAt = "blackforge";
+            Queen_Sword.ReqStationlevel = 2;
             Queen_Sword.UpgraderResource = "Upgrader6Weapon";
             Queen_Sword.CraftAmount = 1;
             Queen_Sword.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1814,6 +1841,7 @@ namespace ValheimArmory
             Iron_dualaxes.Prefab = "VAIron_dualaxes";
             Iron_dualaxes.Icon = "iron_dualaxes";
             Iron_dualaxes.CraftedAt = "forge";
+            Iron_dualaxes.ReqStationlevel = 2;
             Iron_dualaxes.UpgraderResource = "Upgrader2Weapon";
             Iron_dualaxes.CraftAmount = 1;
             Iron_dualaxes.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1940,6 +1968,7 @@ namespace ValheimArmory
             Crystal_Axe.Prefab = "VAcrystal_axe";
             Crystal_Axe.Icon = "silver_axe_1h_icon";
             Crystal_Axe.CraftedAt = "forge";
+            Crystal_Axe.ReqStationlevel = 3;
             Crystal_Axe.UpgraderResource = "Upgrader3Weapon";
             Crystal_Axe.CraftAmount = 1;
             Crystal_Axe.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -1980,6 +2009,7 @@ namespace ValheimArmory
             Crystal_dualaxes.Prefab = "VACrystal_dualaxes";
             Crystal_dualaxes.Icon = "crystal_dualaxes";
             Crystal_dualaxes.CraftedAt = "forge";
+            Crystal_dualaxes.ReqStationlevel = 3;
             Crystal_dualaxes.UpgraderResource = "Upgrader3Weapon";
             Crystal_dualaxes.CraftAmount = 1;
             Crystal_dualaxes.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2103,6 +2133,7 @@ namespace ValheimArmory
             Blackmetal_dualaxes.Prefab = "VABlackmetal_dualaxes";
             Blackmetal_dualaxes.Icon = "blackmetal_dualaxes";
             Blackmetal_dualaxes.CraftedAt = "forge";
+            Blackmetal_dualaxes.ReqStationlevel = 3;
             Blackmetal_dualaxes.UpgraderResource = "Upgrader4Weapon";
             Blackmetal_dualaxes.CraftAmount = 1;
             Blackmetal_dualaxes.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2141,6 +2172,7 @@ namespace ValheimArmory
             Blackmetal_Greataxe.Prefab = "VAblackmetal_2h_axe";
             Blackmetal_Greataxe.Icon = "blackmetal_2h_axe";
             Blackmetal_Greataxe.CraftedAt = "forge";
+            Blackmetal_Greataxe.ReqStationlevel = 4;
             Blackmetal_Greataxe.UpgraderResource = "Upgrader4Weapon";
             Blackmetal_Greataxe.CraftAmount = 1;
             Blackmetal_Greataxe.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2305,6 +2337,7 @@ namespace ValheimArmory
             Eikthyrs_Greataxe.Prefab = "VAAntler_greataxe";
             Eikthyrs_Greataxe.Icon = "antler_greataxe";
             Eikthyrs_Greataxe.CraftedAt = "piece_workbench";
+            Eikthyrs_Greataxe.ReqStationlevel = 2;
             Eikthyrs_Greataxe.UpgraderResource = "Upgrader1Weapon";
             Eikthyrs_Greataxe.CraftAmount = 1;
             Eikthyrs_Greataxe.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2349,6 +2382,7 @@ namespace ValheimArmory
             Blackmetal_Battleaxe.Prefab = "VAblackmetal_battleaxe";
             Blackmetal_Battleaxe.Icon = "blackmetal_battleaxe";
             Blackmetal_Battleaxe.CraftedAt = "forge";
+            Blackmetal_Battleaxe.ReqStationlevel = 4;
             Blackmetal_Battleaxe.UpgraderResource = "Upgrader4Weapon";
             Blackmetal_Battleaxe.CraftAmount = 1;
             Blackmetal_Battleaxe.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2390,6 +2424,7 @@ namespace ValheimArmory
             Flametal_Battleaxe.Prefab = "VAFlametalAxe_2h";
             Flametal_Battleaxe.Icon = "flametal_battleaxe";
             Flametal_Battleaxe.CraftedAt = "blackforge";
+            Flametal_Battleaxe.ReqStationlevel = 2;
             Flametal_Battleaxe.UpgraderResource = "Upgrader6Weapon";
             Flametal_Battleaxe.CraftAmount = 1;
             Flametal_Battleaxe.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2429,6 +2464,7 @@ namespace ValheimArmory
             Flametal_Primal_Battleaxe.Prefab = "VAFlametalAxe_primal_2h";
             Flametal_Primal_Battleaxe.Icon = "flametal_battleaxe_primal";
             Flametal_Primal_Battleaxe.CraftedAt = "blackforge";
+            Flametal_Primal_Battleaxe.ReqStationlevel = 2;
             Flametal_Primal_Battleaxe.UpgraderResource = "Upgrader6Weapon";
             Flametal_Primal_Battleaxe.CraftAmount = 1;
             Flametal_Primal_Battleaxe.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2470,6 +2506,7 @@ namespace ValheimArmory
             Flametal_Lightning_Battleaxe.Prefab = "VAFlametalAxe_lightning_2h";
             Flametal_Lightning_Battleaxe.Icon = "flametal_battleaxe_lightning";
             Flametal_Lightning_Battleaxe.CraftedAt = "blackforge";
+            Flametal_Lightning_Battleaxe.ReqStationlevel = 2;
             Flametal_Lightning_Battleaxe.UpgraderResource = "Upgrader6Weapon";
             Flametal_Lightning_Battleaxe.CraftAmount = 1;
             Flametal_Lightning_Battleaxe.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2511,6 +2548,7 @@ namespace ValheimArmory
             Flametal_Blood_Battleaxe.Prefab = "VAFlametalAxe_blood_2h";
             Flametal_Blood_Battleaxe.Icon = "flametal_battleaxe_blood";
             Flametal_Blood_Battleaxe.CraftedAt = "blackforge";
+            Flametal_Blood_Battleaxe.ReqStationlevel = 2;
             Flametal_Blood_Battleaxe.UpgraderResource = "Upgrader6Weapon";
             Flametal_Blood_Battleaxe.CraftAmount = 1;
             Flametal_Blood_Battleaxe.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2844,6 +2882,7 @@ namespace ValheimArmory
             Flametal_nature_sledge.Prefab = "VAflametal_sledge_nature";
             Flametal_nature_sledge.Icon = "flametal_sledge_nature";
             Flametal_nature_sledge.CraftedAt = "blackforge";
+            Flametal_nature_sledge.ReqStationlevel = 2;
             Flametal_nature_sledge.UpgraderResource = "Upgrader6Weapon";
             Flametal_nature_sledge.CraftAmount = 1;
             Flametal_nature_sledge.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2885,6 +2924,7 @@ namespace ValheimArmory
             Flametal_lightning_sledge.Prefab = "VAflametal_sledge_lightning";
             Flametal_lightning_sledge.Icon = "flametal_sledge_lightning";
             Flametal_lightning_sledge.CraftedAt = "blackforge";
+            Flametal_lightning_sledge.ReqStationlevel = 2;
             Flametal_lightning_sledge.UpgraderResource = "Upgrader6Weapon";
             Flametal_lightning_sledge.CraftAmount = 1;
             Flametal_lightning_sledge.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2926,6 +2966,7 @@ namespace ValheimArmory
             Flametal_blood_sledge.Prefab = "VAflametal_sledge_blood";
             Flametal_blood_sledge.Icon = "flametal_sledge_blood";
             Flametal_blood_sledge.CraftedAt = "blackforge";
+            Flametal_blood_sledge.ReqStationlevel = 2;
             Flametal_blood_sledge.UpgraderResource = "Upgrader6Weapon";
             Flametal_blood_sledge.CraftAmount = 1;
             Flametal_blood_sledge.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -2964,6 +3005,7 @@ namespace ValheimArmory
             Flametal_sledge.Prefab = "VAflametal_sledge";
             Flametal_sledge.Icon = "flametal_sledge";
             Flametal_sledge.CraftedAt = "blackforge";
+            Flametal_sledge.ReqStationlevel = 2;
             Flametal_sledge.UpgraderResource = "Upgrader6Weapon";
             Flametal_sledge.CraftAmount = 1;
             Flametal_sledge.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3039,6 +3081,7 @@ namespace ValheimArmory
             Blackmetal_Sledge.Prefab = "VAblackmetal_sledge";
             Blackmetal_Sledge.Icon = "blackmetal_hammer";
             Blackmetal_Sledge.CraftedAt = "forge";
+            Blackmetal_Sledge.ReqStationlevel = 4;
             Blackmetal_Sledge.UpgraderResource = "Upgrader4Weapon";
             Blackmetal_Sledge.CraftAmount = 1;
             Blackmetal_Sledge.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3159,6 +3202,7 @@ namespace ValheimArmory
             Bonemasses_Rage.Prefab = "VABonemassWarhammer";
             Bonemasses_Rage.Icon = "bonemass_warhammer";
             Bonemasses_Rage.CraftedAt = "forge";
+            Bonemasses_Rage.ReqStationlevel = 2;
             Bonemasses_Rage.UpgraderResource = "Upgrader3Weapon";
             Bonemasses_Rage.CraftAmount = 1;
             Bonemasses_Rage.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3200,6 +3244,7 @@ namespace ValheimArmory
             Silver_Sledge.Prefab = "VASilverSledge";
             Silver_Sledge.Icon = "silver_sledge";
             Silver_Sledge.CraftedAt = "forge";
+            Silver_Sledge.ReqStationlevel = 3;
             Silver_Sledge.UpgraderResource = "Upgrader3Weapon";
             Silver_Sledge.CraftAmount = 1;
             Silver_Sledge.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3348,6 +3393,7 @@ namespace ValheimArmory
             Silver_Atgeir.Prefab = "VASilverAtgeir";
             Silver_Atgeir.Icon = "silver_atgeir";
             Silver_Atgeir.CraftedAt = "forge";
+            Silver_Atgeir.ReqStationlevel = 3;
             Silver_Atgeir.UpgraderResource = "Upgrader3Weapon";
             Silver_Atgeir.CraftAmount = 1;
             Silver_Atgeir.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3385,6 +3431,7 @@ namespace ValheimArmory
             Yagluths_Reach.Prefab = "VAYagluthAtgeir";
             Yagluths_Reach.Icon = "yagluth_atgeir";
             Yagluths_Reach.CraftedAt = "forge";
+            Yagluths_Reach.ReqStationlevel = 4;
             Yagluths_Reach.UpgraderResource = "Upgrader5Weapon";
             Yagluths_Reach.CraftAmount = 1;
             Yagluths_Reach.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3423,6 +3470,7 @@ namespace ValheimArmory
             Flametal_Atgeir.Prefab = "VAMeteorAtgeir";
             Flametal_Atgeir.Icon = "meteor_atgeir";
             Flametal_Atgeir.CraftedAt = "blackforge";
+            Flametal_Atgeir.ReqStationlevel = 2;
             Flametal_Atgeir.UpgraderResource = "Upgrader6Weapon";
             Flametal_Atgeir.CraftAmount = 1;
             Flametal_Atgeir.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3457,6 +3505,7 @@ namespace ValheimArmory
             Flametal_primal_Atgeir.Prefab = "VAMeteorAtgeir_nature";
             Flametal_primal_Atgeir.Icon = "meteor_atgeir_nature";
             Flametal_primal_Atgeir.CraftedAt = "blackforge";
+            Flametal_primal_Atgeir.ReqStationlevel = 2;
             Flametal_primal_Atgeir.UpgraderResource = "Upgrader6Weapon";
             Flametal_primal_Atgeir.CraftAmount = 1;
             Flametal_primal_Atgeir.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3493,6 +3542,7 @@ namespace ValheimArmory
             Flametal_lightning_Atgeir.Prefab = "VAMeteorAtgeir_lightning";
             Flametal_lightning_Atgeir.Icon = "meteor_atgeir_lightning";
             Flametal_lightning_Atgeir.CraftedAt = "blackforge";
+            Flametal_lightning_Atgeir.ReqStationlevel = 2;
             Flametal_lightning_Atgeir.UpgraderResource = "Upgrader6Weapon";
             Flametal_lightning_Atgeir.CraftAmount = 1;
             Flametal_lightning_Atgeir.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3529,6 +3579,7 @@ namespace ValheimArmory
             Flametal_blood_Atgeir.Prefab = "VAMeteorAtgeir_blood";
             Flametal_blood_Atgeir.Icon = "meteor_atgeir_blood";
             Flametal_blood_Atgeir.CraftedAt = "blackforge";
+            Flametal_blood_Atgeir.ReqStationlevel = 2;
             Flametal_blood_Atgeir.UpgraderResource = "Upgrader6Weapon";
             Flametal_blood_Atgeir.CraftAmount = 1;
             Flametal_blood_Atgeir.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3568,6 +3619,7 @@ namespace ValheimArmory
             Serpent_Scale_Buckler.Prefab = "VAserpent_buckler";
             Serpent_Scale_Buckler.Icon = "serpentscale_shield2";
             Serpent_Scale_Buckler.CraftedAt = "forge";
+            Serpent_Scale_Buckler.ReqStationlevel = 3;
             Serpent_Scale_Buckler.UpgraderResource = "Upgrader3Armor";
             Serpent_Scale_Buckler.CraftAmount = 1;
             Serpent_Scale_Buckler.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3603,6 +3655,7 @@ namespace ValheimArmory
             Elders_Bulwark.Prefab = "VAElderRoundShield";
             Elders_Bulwark.Icon = "elder_roundshield";
             Elders_Bulwark.CraftedAt = "forge";
+            Elders_Bulwark.ReqStationlevel = 2;
             Elders_Bulwark.UpgraderResource = "Upgrader2Armor";
             Elders_Bulwark.CraftAmount = 1;
             Elders_Bulwark.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3640,6 +3693,7 @@ namespace ValheimArmory
             Moders_Roundshield.Prefab = "VAModer_RoundShield";
             Moders_Roundshield.Icon = "moder_roundshield";
             Moders_Roundshield.CraftedAt = "forge";
+            Moders_Roundshield.ReqStationlevel = 4;
             Moders_Roundshield.UpgraderResource = "Upgrader4Armor";
             Moders_Roundshield.CraftAmount = 1;
             Moders_Roundshield.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3678,6 +3732,7 @@ namespace ValheimArmory
             Moders_Shield.Prefab = "VAModer_shield";
             Moders_Shield.Icon = "modershiled_v2";
             Moders_Shield.CraftedAt = "forge";
+            Moders_Shield.ReqStationlevel = 4;
             Moders_Shield.UpgraderResource = "Upgrader4Armor";
             Moders_Shield.CraftAmount = 1;
             Moders_Shield.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3716,6 +3771,7 @@ namespace ValheimArmory
             Silver_Wolf_Towershield.Prefab = "VAsilver_tower";
             Silver_Wolf_Towershield.Icon = "silver_tower_shield";
             Silver_Wolf_Towershield.CraftedAt = "forge";
+            Silver_Wolf_Towershield.ReqStationlevel = 3;
             Silver_Wolf_Towershield.UpgraderResource = "Upgrader3Armor";
             Silver_Wolf_Towershield.CraftAmount = 1;
             Silver_Wolf_Towershield.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3905,6 +3961,7 @@ namespace ValheimArmory
             Hati_Knife.Prefab = "VAdagger_blackmetal_mistlands";
             Hati_Knife.Icon = "hatti_knife";
             Hati_Knife.CraftedAt = "blackforge";
+            Hati_Knife.ReqStationlevel = 2;
             Hati_Knife.UpgraderResource = "Upgrader4Weapon";
             Hati_Knife.CraftAmount = 1;
             Hati_Knife.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -3940,6 +3997,7 @@ namespace ValheimArmory
             Blackmetal_knives.Prefab = "VAknife_blackmetal";
             Blackmetal_knives.Icon = "2h_blackmetal_knives";
             Blackmetal_knives.CraftedAt = "forge";
+            Blackmetal_knives.ReqStationlevel = 4;
             Blackmetal_knives.UpgraderResource = "Upgrader4Weapon";
             Blackmetal_knives.CraftAmount = 1;
             Blackmetal_knives.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4011,6 +4069,7 @@ namespace ValheimArmory
             Eikthyrs_knife.Prefab = "VAAntler_dagger";
             Eikthyrs_knife.Icon = "antler_dagger";
             Eikthyrs_knife.CraftedAt = "piece_workbench";
+            Eikthyrs_knife.ReqStationlevel = 2;
             Eikthyrs_knife.UpgraderResource = "Upgrader1Weapon";
             Eikthyrs_knife.CraftAmount = 1;
             Eikthyrs_knife.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4123,6 +4182,7 @@ namespace ValheimArmory
             Rogue_knives.Prefab = "VAdagger_iron_2h";
             Rogue_knives.Icon = "iron_dagger_2h";
             Rogue_knives.CraftedAt = "forge";
+            Rogue_knives.ReqStationlevel = 2;
             Rogue_knives.UpgraderResource = "Upgrader2Weapon";
             Rogue_knives.CraftAmount = 1;
             Rogue_knives.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4159,6 +4219,7 @@ namespace ValheimArmory
             Iron_knives.Prefab = "VAdagger_iron";
             Iron_knives.Icon = "iron_dagger";
             Iron_knives.CraftedAt = "forge";
+            Iron_knives.ReqStationlevel = 2;
             Iron_knives.UpgraderResource = "Upgrader2Weapon";
             Iron_knives.CraftAmount = 1;
             Iron_knives.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4194,6 +4255,7 @@ namespace ValheimArmory
             Silver_knives.Prefab = "VAdagger_silver_2h";
             Silver_knives.Icon = "silver_dagger_2h";
             Silver_knives.CraftedAt = "forge";
+            Silver_knives.ReqStationlevel = 3;
             Silver_knives.UpgraderResource = "Upgrader3Weapon";
             Silver_knives.CraftAmount = 1;
             Silver_knives.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4235,6 +4297,7 @@ namespace ValheimArmory
             Moders_knife.Prefab = "VAdagger_moder";
             Moders_knife.Icon = "moder_dagger";
             Moders_knife.CraftedAt = "forge";
+            Moders_knife.ReqStationlevel = 4;
             Moders_knife.UpgraderResource = "Upgrader4Weapon";
             Moders_knife.CraftAmount = 1;
             Moders_knife.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4320,6 +4383,7 @@ namespace ValheimArmory
             Bonemasses_knife.Prefab = "VABonemassDagger";
             Bonemasses_knife.Icon = "bonemass_dagger";
             Bonemasses_knife.CraftedAt = "forge";
+            Bonemasses_knife.ReqStationlevel = 3;
             Bonemasses_knife.UpgraderResource = "Upgrader3Weapon";
             Bonemasses_knife.CraftAmount = 1;
             Bonemasses_knife.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4361,6 +4425,7 @@ namespace ValheimArmory
             Queens_knife.Prefab = "VAdagger_queen";
             Queens_knife.Icon = "dagger_queen";
             Queens_knife.CraftedAt = "blackforge";
+            Queens_knife.ReqStationlevel = 2;
             Queens_knife.UpgraderResource = "Upgrader6Weapon";
             Queens_knife.CraftAmount = 1;
             Queens_knife.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4402,6 +4467,7 @@ namespace ValheimArmory
             Flametal_knife.Prefab = "VAdagger_meteor";
             Flametal_knife.Icon = "meteor_dagger";
             Flametal_knife.CraftedAt = "blackforge";
+            Flametal_knife.ReqStationlevel = 2;
             Flametal_knife.UpgraderResource = "Upgrader6Weapon";
             Flametal_knife.CraftAmount = 1;
             Flametal_knife.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4439,6 +4505,7 @@ namespace ValheimArmory
             Flametal_primal_knife.Prefab = "VAdagger_meteor_nature";
             Flametal_primal_knife.Icon = "meteor_dagger_primal";
             Flametal_primal_knife.CraftedAt = "blackforge";
+            Flametal_primal_knife.ReqStationlevel = 2;
             Flametal_primal_knife.UpgraderResource = "Upgrader6Weapon";
             Flametal_primal_knife.CraftAmount = 1;
             Flametal_primal_knife.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4477,6 +4544,7 @@ namespace ValheimArmory
             Flametal_lightning_knife.Prefab = "VAdagger_meteor_lightning";
             Flametal_lightning_knife.Icon = "meteor_dagger_lightning";
             Flametal_lightning_knife.CraftedAt = "blackforge";
+            Flametal_lightning_knife.ReqStationlevel = 2;
             Flametal_lightning_knife.UpgraderResource = "Upgrader6Weapon";
             Flametal_lightning_knife.CraftAmount = 1;
             Flametal_lightning_knife.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4515,6 +4583,7 @@ namespace ValheimArmory
             Flametal_blood_knife.Prefab = "VAdagger_meteor_blood";
             Flametal_blood_knife.Icon = "meteor_dagger_blood";
             Flametal_blood_knife.CraftedAt = "blackforge";
+            Flametal_blood_knife.ReqStationlevel = 2;
             Flametal_blood_knife.UpgraderResource = "Upgrader6Weapon";
             Flametal_blood_knife.CraftAmount = 1;
             Flametal_blood_knife.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4551,6 +4620,7 @@ namespace ValheimArmory
             Assassins_knives.Prefab = "VAdagger_meteor_2h";
             Assassins_knives.Icon = "2h_meteor_daggers";
             Assassins_knives.CraftedAt = "blackforge";
+            Assassins_knives.ReqStationlevel = 2;
             Assassins_knives.UpgraderResource = "Upgrader6Weapon";
             Assassins_knives.CraftAmount = 1;
             Assassins_knives.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4588,6 +4658,7 @@ namespace ValheimArmory
             Assassins_primal_knives.Prefab = "VAdagger_meteor_2h_nature";
             Assassins_primal_knives.Icon = "meteor_dagger_primal_2h";
             Assassins_primal_knives.CraftedAt = "blackforge";
+            Assassins_primal_knives.ReqStationlevel = 2;
             Assassins_primal_knives.UpgraderResource = "Upgrader6Weapon";
             Assassins_primal_knives.CraftAmount = 1;
             Assassins_primal_knives.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4626,6 +4697,7 @@ namespace ValheimArmory
             Assassins_lightning_knives.Prefab = "VAdagger_meteor_2h_lightning";
             Assassins_lightning_knives.Icon = "meteor_dagger_lightning_2h";
             Assassins_lightning_knives.CraftedAt = "blackforge";
+            Assassins_lightning_knives.ReqStationlevel = 2;
             Assassins_lightning_knives.UpgraderResource = "Upgrader6Weapon";
             Assassins_lightning_knives.CraftAmount = 1;
             Assassins_lightning_knives.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4664,6 +4736,7 @@ namespace ValheimArmory
             Assassins_blood_knives.Prefab = "VAdagger_meteor_2h_blood";
             Assassins_blood_knives.Icon = "meteor_dagger_blood_2h";
             Assassins_blood_knives.CraftedAt = "blackforge";
+            Assassins_blood_knives.ReqStationlevel = 2;
             Assassins_blood_knives.UpgraderResource = "Upgrader6Weapon";
             Assassins_blood_knives.CraftAmount = 1;
             Assassins_blood_knives.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4737,6 +4810,7 @@ namespace ValheimArmory
             Moders_Strike.Prefab = "VASpearModer";
             Moders_Strike.Icon = "moder_spear";
             Moders_Strike.CraftedAt = "forge";
+            Moders_Strike.ReqStationlevel = 4;
             Moders_Strike.UpgraderResource = "Upgrader4Weapon";
             Moders_Strike.CraftAmount = 1;
             Moders_Strike.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4922,6 +4996,7 @@ namespace ValheimArmory
             Iron_knuckles.Prefab = "VAFist_Iron";
             Iron_knuckles.Icon = "iron_fists";
             Iron_knuckles.CraftedAt = "forge";
+            Iron_knuckles.ReqStationlevel = 2;
             Iron_knuckles.UpgraderResource = "Upgrader2Weapon";
             Iron_knuckles.CraftAmount = 1;
             Iron_knuckles.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -4957,6 +5032,7 @@ namespace ValheimArmory
             Goblin_king_knuckles.Prefab = "VAFist_Yagluth";
             Goblin_king_knuckles.Icon = "yagluth_fists";
             Goblin_king_knuckles.CraftedAt = "forge";
+            Goblin_king_knuckles.ReqStationlevel = 4;
             Goblin_king_knuckles.UpgraderResource = "Upgrader5Weapon";
             Goblin_king_knuckles.CraftAmount = 1;
             Goblin_king_knuckles.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -5179,6 +5255,7 @@ namespace ValheimArmory
             Elders_Fist.Prefab = "VAElder_mace";
             Elders_Fist.Icon = "elder_mace";
             Elders_Fist.CraftedAt = "forge";
+            Elders_Fist.ReqStationlevel = 2;
             Elders_Fist.UpgraderResource = "Upgrader2Weapon";
             Elders_Fist.CraftAmount = 1;
             Elders_Fist.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -5291,6 +5368,7 @@ namespace ValheimArmory
             Staff_of_Spirit.Prefab = "VAStaff_Spirit";
             Staff_of_Spirit.Icon = "spirit_staff";
             Staff_of_Spirit.CraftedAt = "piece_magetable";
+            Staff_of_Spirit.ReqStationlevel = 4;
             Staff_of_Spirit.UpgraderResource = "Upgrader5Weapon";
             Staff_of_Spirit.CraftAmount = 1;
             Staff_of_Spirit.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -5329,6 +5407,7 @@ namespace ValheimArmory
             Druidic_Staff_of_Poison.Prefab = "VAStaff_Druid_Poison";
             Druidic_Staff_of_Poison.Icon = "poison_staff_druidic";
             Druidic_Staff_of_Poison.CraftedAt = "piece_workbench";
+            Druidic_Staff_of_Poison.ReqStationlevel = 2;
             Druidic_Staff_of_Poison.UpgraderResource = "Upgrader2Weapon";
             Druidic_Staff_of_Poison.CraftAmount = 1;
             Druidic_Staff_of_Poison.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -5364,6 +5443,7 @@ namespace ValheimArmory
             Druidic_Staff_of_Spirit.Prefab = "VAStaff_Druid_Spirit";
             Druidic_Staff_of_Spirit.Icon = "spirit_staff_druid";
             Druidic_Staff_of_Spirit.CraftedAt = "piece_workbench";
+            Druidic_Staff_of_Spirit.ReqStationlevel = 2;
             Druidic_Staff_of_Spirit.UpgraderResource = "Upgrader2Weapon";
             Druidic_Staff_of_Spirit.CraftAmount = 1;
             Druidic_Staff_of_Spirit.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -5401,6 +5481,7 @@ namespace ValheimArmory
             Druidic_Staff_of_Ice.Prefab = "VAStaff_Druid_Ice";
             Druidic_Staff_of_Ice.Icon = "ice_staff_druidic";
             Druidic_Staff_of_Ice.CraftedAt = "piece_workbench";
+            Druidic_Staff_of_Ice.ReqStationlevel = 2;
             Druidic_Staff_of_Ice.UpgraderResource = "Upgrader3Weapon";
             Druidic_Staff_of_Ice.CraftAmount = 1;
             Druidic_Staff_of_Ice.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {
@@ -5436,6 +5517,7 @@ namespace ValheimArmory
             Druidic_Staff_of_Fire.Prefab = "VAStaff_Druid_Fire";
             Druidic_Staff_of_Fire.Icon = "fire_staff_druidic";
             Druidic_Staff_of_Fire.CraftedAt = "piece_workbench";
+            Druidic_Staff_of_Fire.ReqStationlevel = 2;
             Druidic_Staff_of_Fire.UpgraderResource = "Upgrader2Weapon";
             Druidic_Staff_of_Fire.CraftAmount = 1;
             Druidic_Staff_of_Fire.ModifableStats = new Dictionary<ItemStat, ItemStatConfig> {

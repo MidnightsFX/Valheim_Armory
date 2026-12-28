@@ -101,7 +101,8 @@ namespace ValheimArmory
         // Renames settings read from the file that nothing has bound yet, so a setting that moves to a new section or
         // key keeps its value. BepInEx holds such values as orphaned entries (not public) and Bind takes its value from
         // there, so this has to run before the new name is bound; the old name is gone from the next save. A value
-        // already saved under the new name is kept. Returns how many values were moved.
+        // already saved under the new name is kept. The old one is dropped, with a warning if its value differs; that shows
+        // once, as the next launch no longer finds it in the file. Returns how many values were moved.
         internal static int RenameUnboundSettings(string oldSection, string oldKeyPrefix, string newSection, string newKeyPrefix)
         {
             Dictionary<ConfigDefinition, string> orphaned = (Dictionary<ConfigDefinition, string>)AccessTools.Property(typeof(ConfigFile), "OrphanedEntries").GetValue(cfg, null);
@@ -111,6 +112,8 @@ namespace ValheimArmory
                 if (orphaned.ContainsKey(renamed) == false) {
                     orphaned.Add(renamed, orphaned[old]);
                     moved++;
+                } else if (orphaned[renamed] != orphaned[old]) {
+                    Logger.LogWarning($"Removing the old setting [{oldSection}] {old.Key} = {orphaned[old]} from the config file, it has no effect. It is now [{newSection}] {renamed.Key}, which is set to {orphaned[renamed]}: change it there instead.");
                 }
                 orphaned.Remove(old);
             }

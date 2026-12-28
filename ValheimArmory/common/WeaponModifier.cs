@@ -128,6 +128,8 @@ namespace ValheimArmory.common
             primary_attack.m_attackType = Attack.AttackType.Horizontal;
             primary_attack.m_attackRange = 2.5f;
             primary_attack.m_attackHeight = 1f;
+            primary_attack.m_attackHeightChar1 = -0.66f;
+            primary_attack.m_attackHeightChar2 = 0.8f;
             primary_attack.m_skillHitType = DestructibleType.Character;
             primary_attack.m_attackAngle = 90f;
             primary_attack.m_attackRayWidth = 0.5f;
@@ -140,7 +142,6 @@ namespace ValheimArmory.common
 
             // Things specific to each weapon
             primary_attack.m_attackStamina = stamina_cost;
-            primary_attack.m_lastChainDamageMultiplier = 2f;
 
             return primary_attack;
         }

@@ -499,6 +499,93 @@ Current configuration options:
 * item enabled
 * Forge of Potential idol (`-upgraderResource`)
 
+### Settings renamed in 1.39.0
+
+Item settings are named after the items as they appear in game since 1.39.0. A config file from before that is moved to the new names the first time it is loaded. After that, an entry under an old name has no effect and is removed from the file at the next launch, with a one-time warning in the log if its value differs from the one under the new name. Use the new names when copying parts of an older file.
+
+<details>
+  <summary>Old and new names</summary>
+
+  The section is `[<Category> - <Name>]`, and its keys start with the name without spaces. The dual version of a renamed sword or mace was renamed with it (`Dual <Name>`).
+
+  | Category | Old name | New name |
+  | ----------- | ----------- | ----------- |
+  | Arrows | Frost Bolt | Silver Frost Bolt |
+  | Arrows | Surtling Core Bolt | Surtling Fire Bolt |
+  | Atgeirs | Eikthyrs Atgeir | Antler Atgeir |
+  | Atgeirs | Yagluths Reach | Goblin King Atgeir |
+  | Axes | Blackmetal Battleaxe | Herkirs Wrath |
+  | Axes | Bonemasses Axe | Bonerot Axe |
+  | Axes | Bonemasses Dualaxes | Bonerot dualaxes |
+  | Axes | Bronze Lumber Axe | Timber Greataxe |
+  | Axes | Bronze dualaxes | Bronze Doubleaxes |
+  | Axes | Eikthyrs Greataxe | Antler Battleaxe |
+  | Axes | Flint dualaxes | Flint Doubleaxes |
+  | Axes | Frostfire Gold Dualaxes | Frostfire Dualaxes |
+  | Axes | Gold Dualaxes | Nord Dualaxes |
+  | Axes | Iron dualaxes | Iron Doubleaxes |
+  | Axes | Jotun dualaxes | Jotuns Dualaxes |
+  | Axes | Jotun halfblade | Jotun Bane |
+  | Axes | Moder dualaxes | Dragonfrost Dualaxes |
+  | Axes | Thunderblood Gold Dualaxes | Thunderblood Dualaxes |
+  | Bows | Bronze Arbelist | Bronze Reinforced Crossbow |
+  | Bows | Eikthyrs Bow | Antler Bow |
+  | Bows | Elders Reach | Vine Crossbow |
+  | Bows | Moder Crossbow | Dragonfrost Crossbow |
+  | Bows | Moder Crossbow (Legacy) | Dragonfrost Crossbow (Legacy) |
+  | Bows | Queens Greatbow | Pincer Greatbow |
+  | Bows | Silver Crossbow | Draugr Claw |
+  | Bows | Wood Crossbow | Crude Wood Crossbow |
+  | Fists | Goblin king knuckles | Goblin Kings Knuckles |
+  | Hammers | Blackmetal Sledge | Sky Shatterer |
+  | Hammers | Bonemasses Rage | Skull Sledge |
+  | Hammers | Elders Rock | Vine Sledge |
+  | Hammers | Flametal blood sledge | Deathblow |
+  | Hammers | Flametal lightning sledge | Thundermaker |
+  | Hammers | Flametal nature sledge | Earthshaker |
+  | Knives | Assassins blood knives | Assassin Blood Knives |
+  | Knives | Assassins knives | Assassin Knives |
+  | Knives | Assassins lightning knives | Assassin Thunder Knives |
+  | Knives | Assassins primal knives | Assassin Primal Knives |
+  | Knives | Bloodgold Knives | Nord Daggers |
+  | Knives | Bonemasses knife | Bonerot Knife |
+  | Knives | Eikthyrs knife | Antler Knife |
+  | Knives | Flametal blood knife | Blood Flametal Knife |
+  | Knives | Flametal lightning knife | Thundering Flametal Knife |
+  | Knives | Flametal primal knife | Primal Flametal Knife |
+  | Knives | Frostfire Bloodgold Knives | Frostfire Daggers |
+  | Knives | Hati Knife | Hati |
+  | Knives | Iron knives | Iron Dagger |
+  | Knives | Moders dualknives | Dragonfrost knives |
+  | Knives | Moders knife | Dragonfrost Knife |
+  | Knives | Queens knife | Carapace Knife |
+  | Knives | Rascals knives | Copper Knives |
+  | Knives | Rogue knives | Iron Knives |
+  | Knives | Thunderblood Bloodgold Knives | Thunderblood Daggers |
+  | Maces | Elders Fist | Vine Mace |
+  | Pickaxes | Bone Blood Pickaxe | Blood Bone Battlepick |
+  | Shields | Dverger Towershield | Blackmarble Tower Shield |
+  | Shields | Elders Bulwark | Vine Shield |
+  | Shields | Moders Roundshield | Dragonfrost Shield |
+  | Shields | Serpent Scale Buckler | Serpent Scaled Shield |
+  | Shields | Silver Wolf Towershield | Silver Tower Shield |
+  | Spears | Fader Spear | Dreadfire Spear |
+  | Spears | Moders Strike | Dragonfrost Spear |
+  | Swords | Bonemasses Greatsword | Bonerot Greatsword |
+  | Swords | Bonemasses Sword | Bonerot Sword |
+  | Swords | Eikthyrs Sword | Antler Sword |
+  | Swords | Elders Balance | Vine Sword |
+  | Swords | Faders Greatsword | Dreadfire Greatsword |
+  | Swords | Faders Sword | Dreadfire Sword |
+  | Swords | Moders Grasp | Dragonfrost Sword |
+  | Swords | Moders Greatsword | Dragonfrost Greatsword |
+  | Swords | Queen Greatsword | Pincer Greatsword |
+  | Swords | Queen Sword | Carapace Sword |
+  | Swords | Silver Greatsword | Silver Runic Greatsword |
+  | Swords | Yagluths Greatsword | Goblin King Greatsword |
+
+</details>
+
 ### Dedicated servers
 
 A dedicated server registers Valheim Armory's items the same way a client does. The server rolls treasure

@@ -1,3 +1,16 @@
+**1.39.1**
+ ---
+ ```
+- One handed axes and the Bronze knuckles now land the heavy last swing of their combo.
+- Several weapons and the vanilla sledges' swing no longer miss enemies standing a little lower or higher than you.
+- The second attack of dual axes and the Dragonfrost Axe now covers as much of an arc as vanilla's.
+- Shots from the Blood Bone Bow, Carapace Blood Bow and Soulstealer now point where they are flying instead of tilting upwards.
+- Stabs with the Flint, Dragonfrost and Dreadfire Spears now deal the damage their tooltip shows instead of more.
+- The Blackmarble Tower Shield keeps pushing the mist away for as long as it is worn.
+- Brings back the crafting station levels many items lost in an old update, existing settings are not changed.
+- Leftover settings under an item's old name are now removed from the config file with a one-time warning in the log, the README lists the old and new names.
+ ```
+
 **1.39.0**
  ---
  ```
